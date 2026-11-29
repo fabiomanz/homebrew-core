@@ -19,10 +19,6 @@ class Mbedtls < Formula
     sha256 cellar: :any, tahoe: "e8aa8253ed4fb7ad117de1e65c305713613c8c1137a150dd20bef1680d569eae"
   end
 
-  # https://lists.trustedfirmware.org/archives/list/mbed-tls@lists.trustedfirmware.org/thread/YPIGCB7WN6GCHOGEGKOJXUYAP7OK527W/
-  deprecate! date: "2027-04-01", because: :unmaintained
-  disable! date: "2028-04-01", because: :unmaintained
-
   depends_on "cmake" => :build
 
   uses_from_macos "python" => :build

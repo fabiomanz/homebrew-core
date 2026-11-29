@@ -1,5 +1,7 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	c207e8c95a416e79e0530c4618cc5230c78bfc8a	1.6.5_1	1.6.6
-cargo-c	Formula/c/cargo-c.rb	c207e8c95a416e79e0530c4618cc5230c78bfc8a	0.10.26	0.10.28
-curl-impersonate	Formula/c/curl-impersonate.rb	c207e8c95a416e79e0530c4618cc5230c78bfc8a	2.3.2	2.3.3
-hiredis	Formula/h/hiredis.rb	c207e8c95a416e79e0530c4618cc5230c78bfc8a	1.5.0	1.5.1
+apr-util	Formula/a/apr-util.rb	8473381bceeb37691448aa624a6db8f810981fec	1.6.5_1	1.6.6
+bat	Formula/b/bat.rb	8473381bceeb37691448aa624a6db8f810981fec	0.26.1	0.27.0
+cargo-c	Formula/c/cargo-c.rb	8473381bceeb37691448aa624a6db8f810981fec	0.10.26	0.10.28
+curl-impersonate	Formula/c/curl-impersonate.rb	8473381bceeb37691448aa624a6db8f810981fec	2.3.2	2.3.3
+hiredis	Formula/h/hiredis.rb	8473381bceeb37691448aa624a6db8f810981fec	1.5.0	1.5.1
+pipx	Formula/p/pipx.rb	8473381bceeb37691448aa624a6db8f810981fec	1.19.1	1.19.2
