@@ -1,16 +1,14 @@
 class Qtserialport < Formula
   desc "Provides classes to interact with hardware and virtual serial ports"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz"
-  mirror "https://mirrors.ukfast.co.uk/sites/qt.io/archive/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz"
-  sha256 "ba8886a54eee466e57c9fa1341255cc09c462c84baab3ee7b19d67cdbcbd71c3"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtserialport-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtserialport-everywhere-src-6.12.1.tar.xz"
+  sha256 "ee05511d4993438b6b2babd8df8f8fae8c5e7aab563090dd81f1f0be9bbb3374"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtserialport.git", branch: "dev"
 
   livecheck do
@@ -19,7 +17,7 @@ class Qtserialport < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "df350f036519c69d296aa3a6135b2811fe6456a3301df103ecf0a3ad94bc5593"
+    sha256 cellar: :any, tahoe: "ea74af7b2480d3c6a1cedeace5159eb7d7e5e60aa4e5fc50ca74582e8fc02a22"
   end
 
   depends_on "cmake" => [:build, :test]
