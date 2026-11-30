@@ -3,8 +3,3 @@ apr-util	Formula/a/apr-util.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	1.6.5_1	
 cargo-c	Formula/c/cargo-c.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	0.10.26	0.10.28
 curl-impersonate	Formula/c/curl-impersonate.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	2.3.2	2.3.3
 hiredis	Formula/h/hiredis.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	1.5.0	1.5.1
-qthttpserver	Formula/q/qthttpserver.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	6.12.0_1	6.12.1
-qtlocation	Formula/q/qtlocation.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	6.12.0_1	6.12.1
-qtlottie	Formula/q/qtlottie.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	6.12.0_1	6.12.1
-qttranslations	Formula/q/qttranslations.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	6.12.0	6.12.1
-qtwebview	Formula/q/qtwebview.rb	b2513988658f3ac5cce7fa8983d80602b6bc392d	6.12.0_1	6.12.1
