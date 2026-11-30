@@ -1,17 +1,15 @@
 class Qtserialbus < Formula
   desc "Provides access to serial industrial bus interfaces"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtserialbus-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtserialbus-everywhere-src-6.12.0.tar.xz"
-  mirror "https://mirrors.ukfast.co.uk/sites/qt.io/archive/qt/6.12/6.12.0/submodules/qtserialbus-everywhere-src-6.12.0.tar.xz"
-  sha256 "1099cc24aff9d20c5ba7897c0b617c318098f009edf92f4e6ca97c815f5bdf38"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtserialbus-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtserialbus-everywhere-src-6.12.1.tar.xz"
+  sha256 "a8932fe92971e6db8d4694067b485d59f507554f56468d4e000ba285b4b0d010"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # canbusutil
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtserialbus.git", branch: "dev"
 
   livecheck do
@@ -20,7 +18,7 @@ class Qtserialbus < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "1774c6b5a0af594e0db0a4366d1932cba5c9a499c0dc855eec1be85defc476bc"
+    sha256 cellar: :any, tahoe: "c795e3c96a195dd39211a4027e33838ec77d057abd72157463bb5fc1c8c35510"
   end
 
   depends_on "cmake" => [:build, :test]
