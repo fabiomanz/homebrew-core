@@ -1,9 +1,9 @@
 class Hashcat < Formula
   desc "World's fastest and most advanced password recovery utility"
   homepage "https://hashcat.net/hashcat/"
-  url "https://hashcat.net/files/hashcat-8.0.0.tar.gz"
-  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.0.0.tar.gz"
-  sha256 "d6a7533e1e250a236a8b99d0b725cdd76d8fdce744c7eeacb2bf42210fe4761b"
+  url "https://hashcat.net/files/hashcat-8.1.0.tar.gz"
+  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.1.0.tar.gz"
+  sha256 "df61912cf9d94dd336af9349a864716761fd9ecb3a807e2f0ac56c1b36a3309c"
   license all_of: [
     "MIT",
     "LZMA-SDK-9.22", # deps/LZMA-SDK/
@@ -19,11 +19,8 @@ class Hashcat < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "5201a52f378cd61d4207291c55b4748ad822c3d8101b994aa5e18530c5cc034b"
+    sha256 tahoe: "80b48fa076c63e764726fd1b505cf836b35b04ec4767559fbae6145dccc236e1"
   end
-
-  depends_on "minizip"
-  depends_on "xxhash"
 
   uses_from_macos "python"
 
@@ -39,10 +36,7 @@ class Hashcat < Formula
   end
 
   def install
-    # Remove some bundled dependencies that are not needed
-    (buildpath/"deps").each_child do |dep|
-      rm_r(dep) if %w[OpenCL-Headers unrar xxHash zlib].include?(dep.basename.to_s)
-    end
+    rm_r buildpath/"deps/OpenCL-Headers"
     # The ZC706 bootloader is board firmware, so retain its redistribution notices.
     (buildpath/"docs/license_libs").each_child do |dep|
       rm(dep) unless %w[SSE2NEON LZMA XILINX_FSBL].any? { |dep_name| dep.basename.to_s.start_with?(dep_name) }
@@ -52,10 +46,7 @@ class Hashcat < Formula
       CC=#{ENV.cc}
       COMPTIME=#{ENV["SOURCE_DATE_EPOCH"]}
       PREFIX=#{prefix}
-      USE_SYSTEM_XXHASH=1
       USE_SYSTEM_OPENCL=1
-      USE_SYSTEM_ZLIB=1
-      ENABLE_UNRAR=0
     ]
     system "make", *args
     system "make", "install", *args
@@ -69,9 +60,7 @@ class Hashcat < Formula
     (testpath/"hashcat").mkpath
 
     # OpenCL is not supported on virtualized arm64 macOS
-    # Metal on macOS 27 doesn't seem to work yet
     no_opencl = OS.mac? && Hardware::CPU.virtualized?
-    no_metal = !OS.mac? || MacOS.version >= :golden_gate
 
     args = %w[
       --benchmark
@@ -79,9 +68,10 @@ class Hashcat < Formula
       --workload-profile=2
     ]
     args << (no_opencl ? "--backend-ignore-opencl" : "--opencl-device-types=1,2")
-    args << "--backend-ignore-metal" if OS.mac? && no_metal
+    # Metal fails to find included kernel headers on current macOS, https://github.com/hashcat/hashcat/issues/4968
+    args << "--backend-ignore-metal" if OS.mac?
 
-    if no_opencl && no_metal
+    if no_opencl
       no_platform_message = "No OpenCL, Metal, HIP or CUDA compatible platform found"
       assert_match no_platform_message, shell_output("#{bin}/hashcat_bin #{args.join(" ")} 2>&1", 255)
     else
