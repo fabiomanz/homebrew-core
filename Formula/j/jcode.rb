@@ -1,8 +1,8 @@
 class Jcode < Formula
   desc "AI coding agent harness for the terminal"
   homepage "https://jcode.sh"
-  url "https://github.com/1jehuang/jcode/archive/refs/tags/v1.1.7.tar.gz"
-  sha256 "836161baa29a7ffc4cd5556038a9bd604b55b1ff70e4cdc00fb1523140520ed8"
+  url "https://github.com/1jehuang/jcode/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "0fc974ec724f8e471b452bb60181ea8a47b22a9e4eab64dff262615af9194d0f"
   license "MIT"
 
   livecheck do
@@ -11,12 +11,12 @@ class Jcode < Formula
   end
 
   bottle do
-    manifest_sha256 "e557c540d007846da856be672ab91e63034e74f1e1ef93f7e9d097fd64e6072f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6715e33b96927821a4a00c6d4c6970f1c37e5c13ea7edb279c784c949b517bc9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bbb38d79b65f257db4b556bba7a971ab0b124bb6ec48a059c978fb5211b2863e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b7346d03cbc8442b4f96eef97b13443b17c4ce9f38737ce46e599eaed5621aeb"
-    sha256 cellar: :any,                 arm64_linux:       "7490d0b4bda193458474b13b633a311e31bcaace963d57501cfab28d98762344"
-    sha256 cellar: :any,                 x86_64_linux:      "59a82d9c7a1fb6463b0743f228ad9561d732a8e3db164928fe3e77259b96c821"
+    manifest_sha256 "ef4bf0b6f16023ccb28ef6c58d28a577e84f8e1aaef74123728174ceda25f9ea"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3f4f09dbd0d82b587a3337bd1e2942e2b62467d26d3a95d335f6f25bc24e1f83"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "542e144b5a91064b4eae8a1041d2cc1f232966d3ec2da157c6d3d530e07ed4db"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "97b886e25363fd5c17e8e13eb1001bcd5798599c649a2e7ccf2f0b2e4ebc5686"
+    sha256 cellar: :any,                 arm64_linux:       "70e867569f166b5343211ab9694e972ebcf4ddbd67b763db9ccebd56cc83748b"
+    sha256 cellar: :any,                 x86_64_linux:      "0ca6418bb396feb6314d82b3b8b50ff40fabf9fdef3d7cb936aff94b96c43304"
   end
 
   depends_on "cmake" => :build

@@ -14,6 +14,7 @@ class Qtbase < Formula
   stable do
     url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz"
     mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz"
+    mirror "https://mirrors.ukfast.co.uk/sites/qt.io/archive/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz"
     sha256 "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307"
 
     # Backport to support md4c 0.6.0
@@ -240,9 +241,8 @@ class Qtbase < Formula
       target_link_libraries(test PRIVATE Qt6::#{modules.join(" Qt6::")})
     CMAKE
 
-    qt_modules = modules.join(" ").downcase
     (testpath/"test.pro").write <<~QMAKE
-      QT      += #{qt_modules}
+      QT      += #{modules.join(" ").downcase}
       TARGET   = test
       CONFIG  += console
       CONFIG  -= app_bundle
