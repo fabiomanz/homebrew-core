@@ -1,16 +1,14 @@
 class Qtquicktimeline < Formula
   desc "Enables keyframe-based animations and parameterization"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtquicktimeline-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtquicktimeline-everywhere-src-6.12.0.tar.xz"
-  mirror "https://mirrors.ukfast.co.uk/sites/qt.io/archive/qt/6.12/6.12.0/submodules/qtquicktimeline-everywhere-src-6.12.0.tar.xz"
-  sha256 "6919153c841478c113f0ad20526f40e606590968334762ec6ccbc96002f8da19"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtquicktimeline-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtquicktimeline-everywhere-src-6.12.1.tar.xz"
+  sha256 "2dea872fa020f7f0b12a340127c88108cff00439e54f6bfe61853507e8f01617"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtquicktimeline.git", branch: "dev"
 
   livecheck do
@@ -19,7 +17,7 @@ class Qtquicktimeline < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "5f3b453253f69edb5c1940205cfc2eb7cdee6d3380746b9e5a9c6107f0eeab6c"
+    sha256 cellar: :any, tahoe: "883011eed52b2efceef82ae428438ed5208f99521441909c5b8b9debedff6be6"
   end
 
   depends_on "cmake" => :build
