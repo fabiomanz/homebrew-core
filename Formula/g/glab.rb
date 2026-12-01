@@ -2,8 +2,8 @@ class Glab < Formula
   desc "Open-source GitLab command-line tool"
   homepage "https://gitlab.com/gitlab-org/cli"
   url "https://gitlab.com/gitlab-org/cli.git",
-    tag:      "v1.133.0",
-    revision: "093bdd1b82d84dd066eefc9fac91d382e3128899"
+    tag:      "v1.134.0",
+    revision: "589b73a5b7ab21689e28cf26176bd5a4b589df16"
   license "MIT"
   compatibility_version 1
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
@@ -12,7 +12,7 @@ class Glab < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, tahoe: "dc4ee2817ecd19ab38b58c01c2e1ca4c969c3046d19d995cbea7d730bf1f370c"
+    sha256 cellar: :any_skip_relocation, tahoe: "b11ab104768db1cb91893dda8a55e38096988f7f3b20665a4e5148cd61ae47ce"
   end
 
   depends_on "go" => :build

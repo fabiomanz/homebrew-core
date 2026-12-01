@@ -1,8 +1,8 @@
 class Simdutf < Formula
   desc "Unicode conversion routines, fast"
   homepage "https://simdutf.github.io/simdutf/"
-  url "https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.0.tar.gz"
-  sha256 "833a71de6224a3370e7116af1a2c2e666a6a9efe63c41198e6197f7e047674b3"
+  url "https://github.com/simdutf/simdutf/archive/refs/tags/v9.5.1.tar.gz"
+  sha256 "c04207d091ad016f2b770f54b27987b9180e4dc303e758b990e7573d28eefa0d"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 9
   head "https://github.com/simdutf/simdutf.git", branch: "master"
@@ -14,7 +14,7 @@ class Simdutf < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "7b17a25e542dbc4b48c37e5ddff1864fffce851fa6f7a07067fb2d1b18d64ec3"
+    sha256 cellar: :any, tahoe: "47b84bee176993db48cee5635902b4c6019b2519fec3d79f6e262a67bfc4e352"
   end
 
   depends_on "aklomp-base64" => :build

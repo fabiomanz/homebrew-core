@@ -1,8 +1,8 @@
 class AwsCMqtt < Formula
   desc "C99 implementation of the MQTT 3.1.1 specification"
   homepage "https://github.com/awslabs/aws-c-mqtt"
-  url "https://github.com/awslabs/aws-c-mqtt/archive/refs/tags/v1.1.4.tar.gz"
-  sha256 "7180dc078c8e815856bcc21c88a57ec36e61893ffe4585b4ec855284c0d96674"
+  url "https://github.com/awslabs/aws-c-mqtt/archive/refs/tags/v1.1.5.tar.gz"
+  sha256 "b96c6bfb7a6b128f1863165d741b3540bc3fbabbfebd22cf228d93a6ca3c351b"
   license "Apache-2.0"
   compatibility_version 4
 
@@ -13,7 +13,7 @@ class AwsCMqtt < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "06c373351395493317d1195450dae59ee786736772fe213a6a9ab3db8b889f1e"
+    sha256 cellar: :any, tahoe: "99773fcb43281c5e4b6dc897e28f31d0a15d1c3ae56801046a80e461fe01a883"
   end
 
   depends_on "cmake" => :build

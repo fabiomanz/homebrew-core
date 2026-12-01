@@ -1,14 +1,7 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
 apr-util	Formula/a/apr-util.rb	821148295aacd439daa4229e6facaefd137b2832	1.6.5_1	1.6.6
-aws-c-mqtt	Formula/a/aws-c-mqtt.rb	821148295aacd439daa4229e6facaefd137b2832	1.1.4	1.1.5
-awscli	Formula/a/awscli.rb	821148295aacd439daa4229e6facaefd137b2832	2.42.7	2.43.0
 cargo-c	Formula/c/cargo-c.rb	821148295aacd439daa4229e6facaefd137b2832	0.10.26	0.10.28
-ccache	Formula/c/ccache.rb	821148295aacd439daa4229e6facaefd137b2832	4.14.3	4.14.4
 curl-impersonate	Formula/c/curl-impersonate.rb	821148295aacd439daa4229e6facaefd137b2832	2.3.2	2.3.3
 dart-sdk	Formula/d/dart-sdk.rb	821148295aacd439daa4229e6facaefd137b2832	3.14.1	3.14.2
 dartaotruntime	Formula/d/dartaotruntime.rb	821148295aacd439daa4229e6facaefd137b2832	3.14.1	3.14.2
-glab	Formula/g/glab.rb	821148295aacd439daa4229e6facaefd137b2832	1.133.0	1.134.0
-hiredis	Formula/h/hiredis.rb	821148295aacd439daa4229e6facaefd137b2832	1.5.0	1.5.1
 node	Formula/n/node.rb	821148295aacd439daa4229e6facaefd137b2832	26.13.1_4	26.14.0
-qemu	Formula/q/qemu.rb	821148295aacd439daa4229e6facaefd137b2832	11.1.3	11.1.4
-simdutf	Formula/s/simdutf.rb	821148295aacd439daa4229e6facaefd137b2832	9.5.0	9.5.1

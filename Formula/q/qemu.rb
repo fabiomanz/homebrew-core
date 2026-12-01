@@ -1,8 +1,8 @@
 class Qemu < Formula
   desc "Generic machine emulator and virtualizer"
   homepage "https://www.qemu.org/"
-  url "https://download.qemu.org/qemu-11.1.3.tar.xz"
-  sha256 "5a8289c7940dc77d3873c81a6c29ba3afe1446fc9d36e77fa1658cdbecb84b22"
+  url "https://download.qemu.org/qemu-11.1.4.tar.xz"
+  sha256 "2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458"
   license "GPL-2.0-only"
   compatibility_version 1
   head "https://gitlab.com/qemu-project/qemu.git", branch: "master"
@@ -14,7 +14,7 @@ class Qemu < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "fa15d3f81ea43fef73ba2ea8cef9ad884e2f782f52cd7c818ec30dd777138e56"
+    sha256 tahoe: "3cb07e308c7830bbfca0243b8bb285316ce383ec0d708499f0a083e925013333"
   end
 
   depends_on "bison" => :build # >= 3.0
@@ -45,6 +45,10 @@ class Qemu < Formula
   uses_from_macos "flex" => :build
   uses_from_macos "bzip2"
 
+  on_macos do
+    depends_on "llvm" => :build if DevelopmentTools.clang_build_version <= 1499
+  end
+
   on_linux do
     depends_on "attr"
     depends_on "cairo"
@@ -59,6 +63,11 @@ class Qemu < Formula
     depends_on "mesa"
     depends_on "systemd"
     depends_on "zlib-ng-compat"
+  end
+
+  fails_with :clang do
+    build 1499
+    cause "Requires Xcode Clang 15 or newer"
   end
 
   deny_network_access!
