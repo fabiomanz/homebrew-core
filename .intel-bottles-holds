@@ -4,4 +4,3 @@ cargo-c	Formula/c/cargo-c.rb	821148295aacd439daa4229e6facaefd137b2832	0.10.26	0.
 curl-impersonate	Formula/c/curl-impersonate.rb	821148295aacd439daa4229e6facaefd137b2832	2.3.2	2.3.3
 dart-sdk	Formula/d/dart-sdk.rb	821148295aacd439daa4229e6facaefd137b2832	3.14.1	3.14.2
 dartaotruntime	Formula/d/dartaotruntime.rb	821148295aacd439daa4229e6facaefd137b2832	3.14.1	3.14.2
-node	Formula/n/node.rb	821148295aacd439daa4229e6facaefd137b2832	26.13.1_4	26.14.0
