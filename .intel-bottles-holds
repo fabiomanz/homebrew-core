@@ -5,4 +5,3 @@ curl-impersonate	Formula/c/curl-impersonate.rb	2b27cad05e11ea1fcebfc3409d65d6255
 dart-sdk	Formula/d/dart-sdk.rb	2b27cad05e11ea1fcebfc3409d65d62550e461f5	3.14.1	3.14.2
 dartaotruntime	Formula/d/dartaotruntime.rb	2b27cad05e11ea1fcebfc3409d65d62550e461f5	3.14.1	3.14.2
 lld	Formula/l/lld.rb	2b27cad05e11ea1fcebfc3409d65d62550e461f5	23.1.6	23.1.7
-uv	Formula/u/uv.rb	2b27cad05e11ea1fcebfc3409d65d62550e461f5	0.13.10	0.13.12
