@@ -1,16 +1,15 @@
 class Cryptography < Formula
   desc "Cryptographic recipes and primitives for Python"
   homepage "https://cryptography.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-  sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+  url "https://files.pythonhosted.org/packages/11/47/8efef61675188cc7d2c2aa1198510e945f09da25be72865373a39fc6e8d6/cryptography-51.0.0.tar.gz"
+  sha256 "e0de4d4939458eb3e8efac86b398959959930babc6931572792f9ba8e5c5d47d"
   license any_of: ["Apache-2.0", "BSD-3-Clause"]
-  revision 2
   compatibility_version 2
   head "https://github.com/pyca/cryptography.git", branch: "main"
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "fefde079108005132d60ce764fa7fd2f02e70425e26569d0a7ea2b7185a0c294"
+    sha256 cellar: :any, tahoe: "76255892a7b16fc75f87f5aea120c4888c6951e6f7e2d4fefdec68a0c712eed3"
   end
 
   depends_on "maturin" => :build
@@ -24,15 +23,9 @@ class Cryptography < Formula
 
   pypi_packages exclude_packages: ["cffi", "pycparser"]
 
-  def pythons
-    deps.map(&:to_formula)
-        .select { |f| f.name.start_with?("python@") }
-        .map { |f| f.opt_libexec/"bin/python" }
-  end
-
   def install
     # TODO: Avoid building multiple times as binaries are already built in limited API mode
-    pythons.each do |python3|
+    python3_interpreters.each do |python3|
       system python3, "-m", "pip", "install", *std_pip_args, "."
     end
   end
@@ -46,7 +39,7 @@ class Cryptography < Formula
       print(f.decrypt(token))
     PYTHON
 
-    pythons.each do |python3|
+    python3_interpreters.each do |python3|
       assert_match "b'homebrew'", shell_output("#{python3} test.py")
     end
   end
