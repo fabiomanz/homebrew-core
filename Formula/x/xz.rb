@@ -1,10 +1,10 @@
 class Xz < Formula
   desc "General-purpose data compression with high compression ratio"
   homepage "https://tukaani.org/xz/"
-  url "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz"
-  mirror "https://downloads.sourceforge.net/project/lzmautils/xz-5.8.4.tar.gz"
-  mirror "http://downloads.sourceforge.net/project/lzmautils/xz-5.8.4.tar.gz"
-  sha256 "0014c7886930454fe8bd4228665b51af55eeae560ea135c9c4cd33f55b2591d9"
+  url "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz"
+  mirror "https://downloads.sourceforge.net/project/lzmautils/xz-5.8.5.tar.gz"
+  mirror "http://downloads.sourceforge.net/project/lzmautils/xz-5.8.5.tar.gz"
+  sha256 "7393bd41ebac79c9817547f27b599a55db5574978f5902453f5a9e6665fec789"
   license all_of: [
     "0BSD",
     "GPL-2.0-or-later",
@@ -14,7 +14,7 @@ class Xz < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+    sha256 cellar: :any, tahoe: "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
   end
 
   deny_network_access!

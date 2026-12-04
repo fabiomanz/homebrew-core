@@ -9,14 +9,8 @@ cryptography	Formula/c/cryptography.rb	2477397f00697c334df99eec5bb639abc6fd869b	
 curl-impersonate	Formula/c/curl-impersonate.rb	2477397f00697c334df99eec5bb639abc6fd869b	2.3.2	2.3.3
 dart-sdk	Formula/d/dart-sdk.rb	2477397f00697c334df99eec5bb639abc6fd869b	3.14.1	3.14.2
 dartaotruntime	Formula/d/dartaotruntime.rb	2477397f00697c334df99eec5bb639abc6fd869b	3.14.1	3.14.2
-gh	Formula/g/gh.rb	2477397f00697c334df99eec5bb639abc6fd869b	2.106.0	2.106.1
-glab	Formula/g/glab.rb	2477397f00697c334df99eec5bb639abc6fd869b	1.134.0	1.135.0
 libgit2	Formula/lib/libgit2.rb	2477397f00697c334df99eec5bb639abc6fd869b	1.9.7_2	1.9.7_3
 lld	Formula/l/lld.rb	2477397f00697c334df99eec5bb639abc6fd869b	23.1.6	23.1.7
-llhttp	Formula/l/llhttp.rb	2477397f00697c334df99eec5bb639abc6fd869b	9.4.4	9.5.0
-mpg123	Formula/m/mpg123.rb	2477397f00697c334df99eec5bb639abc6fd869b	1.33.7	1.34.0
 node	Formula/n/node.rb	2477397f00697c334df99eec5bb639abc6fd869b	26.14.0	26.14.0_1
-openvpn	Formula/o/openvpn.rb	2477397f00697c334df99eec5bb639abc6fd869b	2.7.9	2.7.10
 poppler	Formula/p/poppler.rb	2477397f00697c334df99eec5bb639abc6fd869b	26.11.0	26.12.0
-xz	Formula/x/xz.rb	2477397f00697c334df99eec5bb639abc6fd869b	5.8.4	5.8.5
 z3	Formula/z/z3.rb	2477397f00697c334df99eec5bb639abc6fd869b	5.4.1	5.4.2

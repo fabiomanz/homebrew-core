@@ -1,9 +1,9 @@
 class Openvpn < Formula
   desc "SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension"
   homepage "https://openvpn.net/community/"
-  url "https://swupdate.openvpn.net/community/releases/openvpn-2.7.9.tar.gz"
-  mirror "https://build.openvpn.net/downloads/releases/openvpn-2.7.9.tar.gz"
-  sha256 "c42a6ed892ddfe2d6e3317a5040f19bec5827564affb2fe3f2b3904a94daacb1"
+  url "https://swupdate.openvpn.net/community/releases/openvpn-2.7.10.tar.gz"
+  mirror "https://build.openvpn.net/downloads/releases/openvpn-2.7.10.tar.gz"
+  sha256 "0584613ade97a5ab67bf3e7b99feaaf6a70d50f8a2600a66cc32ed2458d64d63"
   license "GPL-2.0-only" => { with: "openvpn-openssl-exception" }
   compatibility_version 1
 
@@ -14,7 +14,7 @@ class Openvpn < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "2d7231be0cf50cb4a38433417798af274ab1ba509ff2eefa641da6388860a486"
+    sha256 tahoe: "927a1649f3dd42ad36febf68b5997ede519b0dd3a31c7c2ffa1879f299ca7731"
   end
 
   depends_on "pkgconf" => :build
@@ -30,6 +30,8 @@ class Openvpn < Formula
     depends_on "net-tools"
   end
 
+  deny_network_access!
+
   def install
     system "./configure", "--disable-silent-rules",
                           "--with-crypto-library=openssl",
@@ -43,9 +45,6 @@ class Openvpn < Formula
       end
     end
     system "make", "install"
-
-    inreplace "sample/sample-config-files/openvpn-startup.sh",
-              "/etc/openvpn", etc/"openvpn"
 
     (doc/"samples").install Dir["sample/sample-*"]
     (etc/"openvpn").install doc/"samples/sample-config-files/client.conf"
