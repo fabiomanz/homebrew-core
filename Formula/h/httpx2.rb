@@ -3,13 +3,13 @@ class Httpx2 < Formula
 
   desc "HTTP client library for Python"
   homepage "https://httpx2.pydantic.dev"
-  url "https://files.pythonhosted.org/packages/65/39/26097287d6ff579ce0e74e5d2e0559bc38cbfe193aa6b816d922ae8ec4c2/httpx2-2.17.0.tar.gz"
-  sha256 "807d9eb393c8d8c20accf33a6a596343dfda6c7cdbcb972ed4163c900dcdf89f"
+  url "https://files.pythonhosted.org/packages/f7/1d/244f22583924537e7478735d634e9fd910183016eb9aae305194d12947fc/httpx2-2.17.2.tar.gz"
+  sha256 "6688af4095a9b8237f543c2e0afd03b4daf5df8ba5e84d8b4446b95a30e7d649"
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "a1fce2b191074646726c5a5956db907af0687df02108c1674b1c0b5badddc1c4"
-    sha256 cellar: :any_skip_relocation, all: "be4156468b88a7b92263292fe93823c8b530d7721325dc6d309c2dcc14096faa"
+    manifest_sha256 "f7086080cc25f7b131fda622c4e119813a8842fd9d29922b03549addb5c3a8de"
+    sha256 cellar: :any_skip_relocation, all: "9dfdb2d5075df8cd3ac35b063ae8c2ef60b8e0bb8e33711788f593537c22cc46"
   end
 
   depends_on "python@3.15"
@@ -42,8 +42,8 @@ class Httpx2 < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/ae/c2/5ceabefc58023fb8d40d16f35e389d6ce1f0641e07852e20b10a17723ada/httpcore2-2.17.0.tar.gz"
-    sha256 "cf652b1f8e892ada4ab189b395c444ca3afbea4cb9a05f9a8359431228c0d040"
+    url "https://files.pythonhosted.org/packages/57/93/24d787ecdfb20a4ca63f54956d95c831876740f90e018bee4c526821e112/httpcore2-2.17.2.tar.gz"
+    sha256 "95c217c000b88ad2fa1082bd04524dad983ca8114737be2be668a3f0ac73fe59"
   end
 
   resource "hyperframe" do
@@ -52,8 +52,8 @@ class Httpx2 < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
+    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
   end
 
   resource "markdown-it-py" do
