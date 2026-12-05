@@ -4,6 +4,7 @@ class Node < Formula
   url "https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.xz"
   sha256 "41986f2c0cca26730f1861865b4f2ef51b15abc16865f564ca20f87010aad622"
   license "MIT"
+  revision 1
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
 
@@ -14,9 +15,10 @@ class Node < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "e8ed54d1b33c27546b56a0a270f80f7e1b515b2c9ff5cb1205befc08e01c1576"
+    sha256 tahoe: "33fdda6e73b8aada41f9d14c845c83da2687470c7838329a3968e48811c6db54"
   end
 
+  depends_on "highway" => :build
   depends_on "pkgconf" => :build
   depends_on "python@3.15" => :build
   depends_on "rust" => :build
@@ -43,11 +45,9 @@ class Node < Formula
 
   on_macos do
     depends_on "llvm" => :build if DevelopmentTools.clang_build_version <= 1699
-    depends_on "highway"
   end
 
   on_linux do
-    depends_on "highway" => :build
     depends_on "zlib-ng-compat"
   end
 
@@ -91,6 +91,9 @@ class Node < Formula
     if OS.linux? && Hardware::CPU.arm?
       ENV["HOMEBREW_OPTFLAGS"] = Hardware::CPU.optimization_flags.fetch(Hardware.oldest_cpu)
     end
+    # Reduce overlinking to abseil to improve load performance
+    # Remove linkage to highway
+    ENV.append "LDFLAGS", "-Wl,-dead_strip_dylibs" if OS.mac?
 
     # Ensure Homebrew deps are used
     rm_r(["deps/icu-small", "deps/npm"])
