@@ -1,8 +1,8 @@
 class S2n < Formula
   desc "Implementation of the TLS/SSL protocols"
   homepage "https://aws.github.io/s2n-tls/usage-guide/"
-  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.14.tar.gz"
-  sha256 "8a8b87b890de23c980aa31925241b52ee3fa49167f7c72bd6762e5d43d5fa892"
+  url "https://github.com/aws/s2n-tls/archive/refs/tags/v1.7.15.tar.gz"
+  sha256 "8d93bfed9299d912b9b3720336782d60ec0f96949f9664bc4da527756f740bb3"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/aws/s2n-tls.git", branch: "main"
@@ -14,7 +14,7 @@ class S2n < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "310d162d65d5797c2eb98e74bfd45e84622dea07b4598f4b84c506b887baf067"
+    sha256 cellar: :any, tahoe: "2a02220970ef29ed97c291e0f16346892e8316fca9bdff78e78e8aba92f08a00"
   end
 
   depends_on "cmake" => :build
