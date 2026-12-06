@@ -2,6 +2,7 @@ class Llvm < Formula
   desc "Next-gen compiler infrastructure"
   homepage "https://llvm.org/"
   license "Apache-2.0" => { with: "LLVM-exception" }
+  revision 1
   compatibility_version 2
   head "https://github.com/llvm/llvm-project.git", branch: "main"
 
@@ -24,7 +25,7 @@ class Llvm < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "e3814cfada50154eb688ba09c0476d01f23027d2292a61b3bf06f2ea7a5687f4"
+    sha256 cellar: :any, tahoe: "55e37051bae56adebc395380399320c7423dd38f909ff97f78ebf97d8b59bed9"
   end
 
   keg_only :provided_by_macos
