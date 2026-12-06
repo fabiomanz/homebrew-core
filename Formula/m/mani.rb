@@ -1,20 +1,18 @@
 class Mani < Formula
   desc "CLI tool to help you manage repositories"
   homepage "https://manicli.com"
-  url "https://github.com/alajmo/mani/archive/refs/tags/v0.32.1.tar.gz"
-  sha256 "7b061b6606aeb3b024d14009d9028c30b0b56d8d8d4078b39c8d87db696bde1b"
+  url "https://github.com/alajmo/mani/archive/refs/tags/v0.34.0.tar.gz"
+  sha256 "71f801fb9b8325a4d2d146f8de64c6c8e29bdb6894ad37d1f0d2d27f3e2a804d"
   license "MIT"
   head "https://github.com/alajmo/mani.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b3cfc25d224606c1f7e42f650fca2a9b5a1a79c0fcb805e9568ce5887e7210fe"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a25d80d8e58444288e18d3439b71d016f79bf643013f936dbb3d2e84f0078969"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e336167638d0959a709f181cc49df2291513cb39c3695eae0fafec647ec796ba"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e336167638d0959a709f181cc49df2291513cb39c3695eae0fafec647ec796ba"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "e336167638d0959a709f181cc49df2291513cb39c3695eae0fafec647ec796ba"
-    sha256 cellar: :any_skip_relocation, sonoma:            "2d0acfa8235e756111d56b4458d8c6e3464679c86bc1f404cc819b18bf11f6c3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1666c0236bda8ecbe6488698b97c7208b02bfc50223f6c24fbfde5b270c7c7bc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "03277410ed2ad6bcd485125b3a8bbbc43cbe9b3a60c5d392f837d2b4c3b7a0ec"
+    manifest_sha256 "fefccf7f8a14a34a7349390a65a5fe602d3841e37e093f5be03b6ed97f3a1317"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f398482b94f5d917a4e2cf3d2bc6970c9e562cc4eeda5988e0c8b1ac312c083"
+    sha256 cellar: :any,                 x86_64_linux:      "0d2c88ecdb640e557a21ea1c7c524b068df9fae36ecd01664b5097797eda8d72"
   end
 
   depends_on "go" => :build
