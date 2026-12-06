@@ -1,10 +1,10 @@
 class Z3 < Formula
   desc "High-performance theorem prover"
   homepage "https://github.com/Z3Prover/z3"
-  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.2.tar.gz"
-  sha256 "3b9192890bf758a46744061bb05222112b21d61c97c7966f31451d6c4c4c7c71"
+  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.5.0.tar.gz"
+  sha256 "9de78863789c12a2ff50e6498634aee51590b022593cddbf03c5b645c53c9ff2"
   license "MIT"
-  compatibility_version 6
+  compatibility_version 7
   head "https://github.com/Z3Prover/z3.git", branch: "master"
 
   livecheck do
@@ -15,7 +15,7 @@ class Z3 < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "ef2659b1ea877adda7e0abceae5fd9eae451018551e93bbc5a0b400dfede6eed"
+    sha256 cellar: :any, tahoe: "b66941046cac8c575ef830b584dd2a60878d8e89c97f39b10a8d6f380612e33d"
   end
 
   depends_on "cmake" => :build

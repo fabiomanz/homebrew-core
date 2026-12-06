@@ -8,7 +8,3 @@ dartaotruntime	Formula/d/dartaotruntime.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6
 lld	Formula/l/lld.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	23.1.6	23.1.7
 llvm	Formula/l/llvm.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	23.1.7	23.1.7_1
 node	Formula/n/node.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	26.14.0_1	26.14.0_2
-pango	Formula/p/pango.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	1.58.3	1.59.0
-pre-commit	Formula/p/pre-commit.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	4.7.0_2	4.7.0_3
-simdjson	Formula/s/simdjson.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	5.3.0	5.4.1
-z3	Formula/z/z3.rb	36e412f9d3b114e6f0abd45f9d4cdb3e6c7c6643	5.4.2	5.5.0
