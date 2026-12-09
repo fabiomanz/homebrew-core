@@ -1,10 +1,10 @@
 class Dbus < Formula
   # releases: even (1.12.x) = stable, odd (1.13.x) = development
   desc "Message bus system, providing inter-application communication"
-  homepage "https://wiki.freedesktop.org/www/Software/dbus"
-  url "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz"
-  mirror "https://deb.debian.org/debian/pool/main/d/dbus/dbus_1.16.4.orig.tar.xz"
-  sha256 "d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac"
+  homepage "https://wiki.freedesktop.org/Software/dbus/"
+  url "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz"
+  mirror "https://deb.debian.org/debian/pool/main/d/dbus/dbus_1.16.6.orig.tar.xz"
+  sha256 "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a"
   license any_of: ["AFL-2.1", "GPL-2.0-or-later"]
   compatibility_version 1
   head "https://gitlab.freedesktop.org/dbus/dbus.git", branch: "main"
@@ -16,7 +16,7 @@ class Dbus < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+    sha256 tahoe: "43802c7a4ccdffef6530a8dbb920c1d489f10830b24337fd3a5504de85262749"
   end
 
   depends_on "docbook" => :build
@@ -33,6 +33,8 @@ class Dbus < Formula
   # Remove deprecated keys from launchd plist.
   # PR ref: https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/179
   patch :DATA
+
+  deny_network_access!
 
   def install
     # Fix the TMPDIR to one D-Bus doesn't reject due to odd symbols
@@ -58,7 +60,40 @@ class Dbus < Formula
     system "meson", "install", "-C", "build"
 
     # Manually create plist for system bus service
-    (prefix/"org.freedesktop.dbus-system.plist").write system_plist if OS.mac?
+    if OS.mac?
+      (prefix/"org.freedesktop.dbus-system.plist").write <<~PLIST
+        <?xml version="1.0" encoding="UTF-8"?>
+        <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+        <plist version="1.0">
+        <dict>
+          <key>Label</key>
+          <string>org.freedesktop.dbus-system</string>
+          <key>KeepAlive</key>
+          <dict>
+            <key>SuccessfulExit</key>
+            <false/>
+          </dict>
+          <key>ProgramArguments</key>
+          <array>
+            <string>#{opt_bin}/dbus-daemon</string>
+            <string>--nofork</string>
+            <string>--system</string>
+            <string>--nopidfile</string>
+          </array>
+          <key>Sockets</key>
+          <dict>
+            <key>unix_domain_listener</key>
+            <dict>
+              <key>SockPathName</key>
+              <string>#{var}/run/dbus/system_bus_socket</string>
+              <key>SockPathMode</key>
+              <integer>511</integer>
+            </dict>
+          </dict>
+        </dict>
+        </plist>
+      PLIST
+    end
     mkdir etc/"dbus-1/system.d"
     mkdir etc/"dbus-1/session.d"
   end
@@ -88,41 +123,6 @@ class Dbus < Formula
 
   service do
     name macos: "org.freedesktop.dbus-session"
-  end
-
-  def system_plist
-    <<~PLIST
-      <?xml version="1.0" encoding="UTF-8"?>
-      <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-      <plist version="1.0">
-      <dict>
-        <key>Label</key>
-        <string>org.freedesktop.dbus-system</string>
-        <key>KeepAlive</key>
-        <dict>
-          <key>SuccessfulExit</key>
-          <false/>
-        </dict>
-        <key>ProgramArguments</key>
-        <array>
-          <string>#{opt_bin}/dbus-daemon</string>
-          <string>--nofork</string>
-          <string>--system</string>
-          <string>--nopidfile</string>
-        </array>
-        <key>Sockets</key>
-        <dict>
-          <key>unix_domain_listener</key>
-          <dict>
-            <key>SockPathName</key>
-            <string>#{var}/run/dbus/system_bus_socket</string>
-            <key>SockPathMode</key>
-            <integer>511</integer>
-          </dict>
-        </dict>
-      </dict>
-      </plist>
-    PLIST
   end
 
   test do

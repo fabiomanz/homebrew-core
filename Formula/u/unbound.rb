@@ -1,8 +1,8 @@
 class Unbound < Formula
   desc "Validating, recursive, caching DNS resolver"
   homepage "https://www.unbound.net"
-  url "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.2.tar.gz"
-  sha256 "d8ee7aa6bbb3ff1be7d9e57637d0d0ec2f18273a8efff1a0afe2c665858b96f7"
+  url "https://nlnetlabs.nl/downloads/unbound/unbound-1.26.3.tar.gz"
+  sha256 "9a5d920d9bfbfda561a9e14fad286f3d76906d037c5a152c75c895539da5df04"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/NLnetLabs/unbound.git", branch: "master"
@@ -17,7 +17,7 @@ class Unbound < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "1a4714b51160500c3f3c1c8c4c8085cf35fe4132693e7a7f7346b603352f627e"
+    sha256 tahoe: "794e73ebfbc4c0f1c88ddfe2ab6b3b92f4fa65a27d97e53635b4cbc7781e7bea"
   end
 
   depends_on "libevent"
@@ -29,7 +29,13 @@ class Unbound < Formula
   deny_network_access!
 
   def install
-    expat_prefix = OS.mac? ? "#{MacOS.sdk_for_formula(self).path}/usr" : formula_opt_prefix("expat")
+    expat_prefix = if OS.mac?
+      sdk_path = MacOS.sdk_for_formula(self).path
+      "#{sdk_path}/usr"
+    else
+      formula_opt_prefix("expat")
+    end
+    openssl_prefix = dep("openssl").opt_prefix
     args = %W[
       --prefix=#{prefix}
       --sysconfdir=#{etc}
@@ -39,7 +45,7 @@ class Unbound < Formula
       --with-libevent=#{formula_opt_prefix("libevent")}
       --with-libexpat=#{expat_prefix}
       --with-libnghttp2=#{formula_opt_prefix("libnghttp2")}
-      --with-ssl=#{formula_opt_prefix("openssl@4")}
+      --with-ssl=#{openssl_prefix}
     ]
 
     system "./configure", *args
