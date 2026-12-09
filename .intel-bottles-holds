@@ -1,6 +1,19 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	2c11a06da8efd46bb09fe63088c3279d2c4782c2	1.6.5_1	1.6.6
-buf	Formula/b/buf.rb	2c11a06da8efd46bb09fe63088c3279d2c4782c2	1.75.0	1.76.0
-cargo-c	Formula/c/cargo-c.rb	2c11a06da8efd46bb09fe63088c3279d2c4782c2	0.10.26	0.10.28
-dart-sdk	Formula/d/dart-sdk.rb	2c11a06da8efd46bb09fe63088c3279d2c4782c2	3.14.1	3.14.3
-dartaotruntime	Formula/d/dartaotruntime.rb	2c11a06da8efd46bb09fe63088c3279d2c4782c2	3.14.1	3.14.3
+apr-util	Formula/a/apr-util.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	2.43.4	2.43.5
+buf	Formula/b/buf.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.75.0	1.76.0
+cargo-c	Formula/c/cargo-c.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	0.10.26	0.10.28
+dart-sass	Formula/d/dart-sass.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.108.2_1	1.109.0
+dart-sdk	Formula/d/dart-sdk.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	3.14.1	3.14.3
+dartaotruntime	Formula/d/dartaotruntime.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	3.14.1	3.14.3
+dbus	Formula/d/dbus.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.16.4	1.16.6
+deno	Formula/d/deno.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	2.9.8	2.9.9
+glab	Formula/g/glab.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.136.0	1.137.0
+go	Formula/g/go.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.27.4	1.27.5
+librist	Formula/lib/librist.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	0.2.20	0.2.21
+merve	Formula/m/merve.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.2.2_6	1.2.3
+node	Formula/n/node.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	26.14.0_2	26.15.0
+python@3.14	Formula/p/python@3.14.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	3.14.10	3.14.11
+python@3.15	Formula/p/python@3.15.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	3.15.2	3.15.3
+tmux	Formula/t/tmux.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	3.8	3.8a
+unbound	Formula/u/unbound.rb	3a5de1da54f68ba26a87a416fded523d57e42e13	1.26.2	1.26.3

@@ -29,13 +29,7 @@ class Unbound < Formula
   deny_network_access!
 
   def install
-    expat_prefix = if OS.mac?
-      sdk_path = MacOS.sdk_for_formula(self).path
-      "#{sdk_path}/usr"
-    else
-      formula_opt_prefix("expat")
-    end
-    openssl_prefix = dep("openssl").opt_prefix
+    expat_prefix = OS.mac? ? "#{MacOS.sdk_for_formula(self).path}/usr" : formula_opt_prefix("expat")
     args = %W[
       --prefix=#{prefix}
       --sysconfdir=#{etc}
@@ -45,7 +39,7 @@ class Unbound < Formula
       --with-libevent=#{formula_opt_prefix("libevent")}
       --with-libexpat=#{expat_prefix}
       --with-libnghttp2=#{formula_opt_prefix("libnghttp2")}
-      --with-ssl=#{openssl_prefix}
+      --with-ssl=#{formula_opt_prefix("openssl@4")}
     ]
 
     system "./configure", *args

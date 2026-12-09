@@ -3,17 +3,17 @@ class Schemathesis < Formula
 
   desc "Testing tool for web applications with specs"
   homepage "https://schemathesis.readthedocs.io/"
-  url "https://files.pythonhosted.org/packages/04/d8/2947bf8b233c17ec8aa18f4e492d9659af6cc9b2c13e20afd4ceb4d49d57/schemathesis-4.35.0.tar.gz"
-  sha256 "2797124fea4160f6695254c93d1b51a03028f583ef6fa890892d96e443b71121"
+  url "https://files.pythonhosted.org/packages/32/b1/7b1808832cfa469e78692fa95bc0db35978295e68f7ed3d60b5bef589a9e/schemathesis-4.35.2.tar.gz"
+  sha256 "80c9db982f8fb52464b0f57db371970344dc748b36cd46bc2b55fda5bba0cc32"
   license "MIT"
 
   bottle do
-    manifest_sha256 "8539ae2bed1cd834a79f95951ec47ecbf48e537a85892ba1d991ff9a9cd26c76"
-    sha256 cellar: :any, arm64_golden_gate: "c3af9bdb821d2b9eb8cf7790d52a2c77004f30fb03ce4f06383661a591164126"
-    sha256 cellar: :any, arm64_tahoe:       "ca4c8ab85e829c1e544f06fc52c4472f997586e0a8273ae79f73f2bab7a0eb0f"
-    sha256 cellar: :any, arm64_sequoia:     "81cbcb06e42ba3784d12fa62c7d34e9ebe3efa8741f17f933866dff00e0d25d0"
-    sha256 cellar: :any, arm64_linux:       "dfce4114a8a3695e64ebb9e4b7c8b90359f3a55b3ea532f09e9bcd0a6d437f84"
-    sha256 cellar: :any, x86_64_linux:      "f8b6fef29f4f7c886167da929e95f17572cb41a1e1895805483815461b710403"
+    manifest_sha256 "d803638cb75d0792874c460a3c08e55a9a88a07fd25c9a078854fd8dab368694"
+    sha256 cellar: :any, arm64_golden_gate: "e8ebc6b892bbb74baccbc2e04d1664d13ffd2aadfcc7727a523240a706a6fcf1"
+    sha256 cellar: :any, arm64_tahoe:       "93da9fec12da68d3b83d3f628a22941e2dc8d9d6d6c4cc17b307fdb9002bbb5b"
+    sha256 cellar: :any, arm64_sequoia:     "ae1dda5fd3741608db0871b3e51af5e8ae50b7238ec6c9b0a845d16ea940383d"
+    sha256 cellar: :any, arm64_linux:       "31323d9b0a9f8a5059e270f05fff1a4e93a9bc51d409cdda5ea4700180f73a49"
+    sha256 cellar: :any, x86_64_linux:      "209d59b212512d472f86bb14637b5636139cf52c6261429af5cdf2f9f28ba5aa"
   end
 
   depends_on "rust" => :build # for jsonschema-rs
@@ -52,8 +52,8 @@ class Schemathesis < Formula
   end
 
   resource "hypothesis" do
-    url "https://files.pythonhosted.org/packages/02/5b/a544e631b08387fc86f2bc4ba5664d08a9a16e62ef1a4db7e37b440ddd63/hypothesis-6.170.28.tar.gz"
-    sha256 "4569588ccbb9d30218c1674a4fa4e0060fb5ef4a975b9a3787f1b4686ebb6682"
+    url "https://files.pythonhosted.org/packages/82/96/9b41580e9ac2b38e10ba9c7cd2b5bc62423667672b498750e05a93273414/hypothesis-6.170.32.tar.gz"
+    sha256 "d1a9e293b25ccd08f72f32a56a778170c934203cdecf01509c83d821aad51394"
   end
 
   resource "hypothesis-graphql" do
@@ -72,8 +72,8 @@ class Schemathesis < Formula
   end
 
   resource "jsonschema-rs" do
-    url "https://files.pythonhosted.org/packages/f9/68/d0d4473e875a27271161cbb0830f1c0b87ceb6edf17121988e107f29cd48/jsonschema_rs-0.64.1.tar.gz"
-    sha256 "3ee6284aea1d8b85092d6ef93a678f4de6e0d6d2ab7fc22ac9e44ef7d6b8a62a"
+    url "https://files.pythonhosted.org/packages/2d/90/a3bef38feb8e0150aed9e79f18aa6884fe0fa8a723c89599818824e1e13c/jsonschema_rs-0.65.0.tar.gz"
+    sha256 "2e5857a74a8f898614b0748b638a8f9e6efb7469fa6c12760ba1f987ed7c7547"
   end
 
   resource "markdown-it-py" do
