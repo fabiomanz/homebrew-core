@@ -5,9 +5,5 @@ cargo-c	Formula/c/cargo-c.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	0.10.26	0.
 dart-sass	Formula/d/dart-sass.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	1.108.2_1	1.109.0
 dart-sdk	Formula/d/dart-sdk.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	3.14.1	3.14.3
 dartaotruntime	Formula/d/dartaotruntime.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	3.14.1	3.14.3
-frei0r	Formula/f/frei0r.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	3.8.0	3.9.0
-glab	Formula/g/glab.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	1.137.0	1.138.0
-imagemagick	Formula/i/imagemagick.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	7.1.2-36	7.1.2-37
 librist	Formula/lib/librist.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	0.2.20	0.2.21
 pipx	Formula/p/pipx.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	1.19.3	1.19.4
-rclone	Formula/r/rclone.rb	be3aa7ec8d5892eeac3f6cad833279d60df63dad	1.76.0	1.76.1
