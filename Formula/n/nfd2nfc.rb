@@ -1,16 +1,16 @@
 class Nfd2nfc < Formula
   desc "Convert filesystem entry names from NFD to NFC for cross-platform compatibility"
   homepage "https://github.com/elgar328/nfd2nfc"
-  url "https://github.com/elgar328/nfd2nfc/archive/refs/tags/v3.0.1.tar.gz"
-  sha256 "e15be44eeb5efdfebbdfcc46400292d4d49d4370440592b27b5142137fcb7da4"
+  url "https://github.com/elgar328/nfd2nfc/archive/refs/tags/v3.0.3.tar.gz"
+  sha256 "82f795de2c02019eb6d8dcb850d93e4e021ed3e06d10a3715b4372e67d13fc35"
   license "MIT"
   head "https://github.com/elgar328/nfd2nfc.git", branch: "main"
 
   bottle do
-    manifest_sha256 "96e61255d88557a8e701a6032676ba9b61d2288012666a715ca162a8fc5bb9e6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "41e023216cd1093db9f0cff16cd7a7400e9540672cfc08f78a36de4e8ad1af87"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e3713ab7bec826286b76e9e3a4f9fa036243996db9901142696fdfaed17b7101"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4ef8397ac00c14aaafe75cb6c06aa274c6bf4ec3c1f7a562cb1072a5b3083d1f"
+    manifest_sha256 "eaf66acc5138f944b73d66342d0fbb0c534ff14dc8f76984632bea1a9c004f97"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8b6095e65eddf1418c5937d25f6d5c7d39990c3e5d69719e94829bc401f90336"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e217b41918c01bdd5cfef48dad490ab10abed1e181d4b522de2071008d39e35e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "511bbf0a90da956ea2e6880e714598907c869b4ed04a975966cd2f19e076e963"
   end
 
   depends_on "rust" => :build
