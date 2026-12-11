@@ -6,12 +6,8 @@ class Hadolint < Formula
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "2a76217308ff662adbfaf3572a0950d09795402af6833f1f3865b2286d985f31"
-    sha256 cellar: :any, arm64_golden_gate: "9abc5b19ad47c068d4227e801568715f9766ae0535b39556f333e4af461739b5"
-    sha256 cellar: :any, arm64_tahoe:       "87865668240290ad78ea28f1b0be3aae3c13c8d3d7c66f49802780b7024f09dd"
-    sha256 cellar: :any, arm64_sequoia:     "d6fd385a1e72bb501d4f53acc84aec56110d78780332e8aa991e7869e61392c1"
-    sha256 cellar: :any, arm64_linux:       "c9ce142dd1d6cfe60754f4ee4e5cb20eca690b535c7ed5d2bad6d338cb9978cf"
-    sha256 cellar: :any, x86_64_linux:      "30171078895a4c4fc19a16c5652a96cac5404efd5cd390bf4f23f0707abc40ce"
+    root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
+    sha256 cellar: :any, tahoe: "e6c1d696367578571f266a67c6dd8bf234fc4497e5136d37973d44db35402d35"
   end
 
   depends_on "cabal-install" => :build
