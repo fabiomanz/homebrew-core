@@ -2,8 +2,8 @@ class DartSdk < Formula
   desc "Dart Language SDK, including the VM, dart2js, core libraries, and more"
   homepage "https://dart.dev"
   url "https://github.com/dart-lang/sdk.git",
-      tag:      "3.14.1",
-      revision: "c8a0db5978a68d4037f7e5294ffc79867935c8c2"
+      tag:      "3.14.3",
+      revision: "a1c36d80a694895d4174b7229251261d7d524d2d"
   license "BSD-3-Clause"
   compatibility_version 4
 
@@ -14,7 +14,7 @@ class DartSdk < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "ba37ebe141630678f19263c36bacd1c736c02d7585ff5c26581e58dcb4ad5c01"
+    sha256 cellar: :any, tahoe: "7a8642aeda4da8746fd6d048cb249c8f1bc3f41813801f20a4994c1ffe2534d4"
   end
 
   depends_on "ninja" => :build
@@ -31,8 +31,8 @@ class DartSdk < Formula
   # always pull the latest commit from https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main
   resource "depot-tools" do
     url "https://chromium.googlesource.com/chromium/tools/depot_tools.git",
-        revision: "ec77017fb3e090ff02bffb9c6980ebcdd3006ddc"
-    version "ec77017fb3e090ff02bffb9c6980ebcdd3006ddc"
+        revision: "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
+    version "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
 
     livecheck do
       url "https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main?format=JSON"

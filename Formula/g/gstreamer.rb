@@ -5,13 +5,13 @@ class Gstreamer < Formula
   compatibility_version 1
 
   stable do
-    url "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.9/gstreamer-1.28.9.tar.bz2"
-    sha256 "6f4074f5bdd071a074220a3642b5861410aa6929c179d903feff4af82d9a05d7"
+    url "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/archive/1.28.10/gstreamer-1.28.10.tar.bz2"
+    sha256 "f641245d0227deaf1ca4f257f53084e05a78ba5dce2b460dde7d6eb8a9c2ede2"
 
     # When updating this resource, use the tag that matches the GStreamer version.
     resource "rs" do
-      url "https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs/-/archive/gstreamer-1.28.9/gst-plugins-rs-gstreamer-1.28.9.tar.bz2"
-      sha256 "e49ff884f5736a4123cd9a988112f5077c7448dacf74b9390c92d45b67a085a1"
+      url "https://gitlab.freedesktop.org/gstreamer/gst-plugins-rs/-/archive/gstreamer-1.28.10/gst-plugins-rs-gstreamer-1.28.10.tar.bz2"
+      sha256 "117927484ab7531073276b374d0269c1ed7e2d3ccbd461dfcdcf9f64001a8833"
 
       livecheck do
         formula :parent
@@ -26,7 +26,7 @@ class Gstreamer < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "5238df8a8d124e13be5b2567eba43e5ce9fede56b5b9f8e245be3cde840045f4"
+    sha256 tahoe: "c8210a5b2912038a042d47bdd31a55f8d1a742396131a55812bf1c912fe77e56"
   end
 
   head do
@@ -225,7 +225,7 @@ class Gstreamer < Formula
     ENV.append_to_rustflags "--codegen link-args=-Wl,#{rpath_args.join(",")}"
 
     # Make sure the `openssl-sys` crate uses our OpenSSL.
-    ENV["OPENSSL_DIR"] = formula_opt_prefix("openssl@4")
+    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix
 
     # Work around superenv breaking aws-lc-sys `-O0` needed to build CPU Jitter RNG
     ENV["AWS_LC_SYS_NO_JITTER_ENTROPY"] = "1"

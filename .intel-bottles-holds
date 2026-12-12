@@ -1,14 +1,4 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
 apr-util	Formula/a/apr-util.rb	839a8c1901649434f8df176fec2e5de7c5b87223	1.6.5_1	1.6.6
 awscli	Formula/a/awscli.rb	839a8c1901649434f8df176fec2e5de7c5b87223	2.43.5	2.43.7
-bear	Formula/b/bear.rb	839a8c1901649434f8df176fec2e5de7c5b87223	4.3.0	4.3.1
-buf	Formula/b/buf.rb	839a8c1901649434f8df176fec2e5de7c5b87223	1.75.0	1.76.0
-cargo-c	Formula/c/cargo-c.rb	839a8c1901649434f8df176fec2e5de7c5b87223	0.10.26	0.10.28
-dart-sass	Formula/d/dart-sass.rb	839a8c1901649434f8df176fec2e5de7c5b87223	1.108.2_1	1.109.0
-dart-sdk	Formula/d/dart-sdk.rb	839a8c1901649434f8df176fec2e5de7c5b87223	3.14.1	3.14.3
-dartaotruntime	Formula/d/dartaotruntime.rb	839a8c1901649434f8df176fec2e5de7c5b87223	3.14.1	3.14.3
-gh	Formula/g/gh.rb	839a8c1901649434f8df176fec2e5de7c5b87223	2.106.1	2.107.0
-ghostscript	Formula/g/ghostscript.rb	839a8c1901649434f8df176fec2e5de7c5b87223	10.08.0	10.08.1
-gstreamer	Formula/g/gstreamer.rb	839a8c1901649434f8df176fec2e5de7c5b87223	1.28.9	1.28.10
 librist	Formula/lib/librist.rb	839a8c1901649434f8df176fec2e5de7c5b87223	0.2.20	0.2.21
-uv	Formula/u/uv.rb	839a8c1901649434f8df176fec2e5de7c5b87223	0.13.13	0.13.14
