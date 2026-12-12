@@ -1,18 +1,18 @@
 class Zot < Formula
   desc "Lightweight coding agent harness written in Go"
   homepage "https://www.zot.sh/"
-  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "f95de08e666224e36b585140b2cc3d9f456f6c5806c9366f419998325d621dfe"
+  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.7.tar.gz"
+  sha256 "54cd33cec9ef39bf11805eb8d7d3e3c9b6cd20a223945b357474892911e33818"
   license "MIT"
   head "https://github.com/patriceckhart/zot.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ebe6651f290b7981946a49fbfe473de6c87b2a868cfb62af3b951c3f2a06de1c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a6b9483e664f267a84513281850551e8b33f5b3560fb2c3849989a129f56e314"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a6b9483e664f267a84513281850551e8b33f5b3560fb2c3849989a129f56e314"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6b9483e664f267a84513281850551e8b33f5b3560fb2c3849989a129f56e314"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "caef08c4be11c9afd5ec665864e3048227e557443a880fea2bda364765895efa"
-    sha256 cellar: :any,                 x86_64_linux:      "905041d8b3aeb89f259df9f78e2e942af24b46736594ec5a96e2f263250f9b37"
+    manifest_sha256 "06135c44e4d7910f4370772e853582f24e706cc30e91f9cff61cf7385b973aa0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ee45bfc8a5afda7f82af66e330afc0d05718d5d5f624d6d9fae8b6659867aad4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ee45bfc8a5afda7f82af66e330afc0d05718d5d5f624d6d9fae8b6659867aad4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ee45bfc8a5afda7f82af66e330afc0d05718d5d5f624d6d9fae8b6659867aad4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "825ba5faf8a8ffce47489590f9acf8d5fec1f64dbf9b0145d289eaf3c004e951"
+    sha256 cellar: :any,                 x86_64_linux:      "32ec22b43d7725f8412519353f4d007fadae1cdfae1b5e9ef85174dd3ca3329d"
   end
 
   depends_on "go" => :build

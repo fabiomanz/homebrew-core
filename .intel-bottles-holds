@@ -1,4 +1,15 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	839a8c1901649434f8df176fec2e5de7c5b87223	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	839a8c1901649434f8df176fec2e5de7c5b87223	2.43.5	2.43.7
-librist	Formula/lib/librist.rb	839a8c1901649434f8df176fec2e5de7c5b87223	0.2.20	0.2.21
+apr-util	Formula/a/apr-util.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.6.5_1	1.6.6
+aws-c-auth	Formula/a/aws-c-auth.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.1.0	1.2.0
+aws-c-http	Formula/a/aws-c-http.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.3.1	1.3.2
+aws-c-s3	Formula/a/aws-c-s3.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.5.3	1.5.3_1
+awscli	Formula/a/awscli.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	2.43.5	2.43.7_1
+cppcheck	Formula/c/cppcheck.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	2.22.0	2.23.0
+librist	Formula/lib/librist.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	0.2.20	0.2.21
+mysql	Formula/m/mysql.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	26.10.0.1	26.10.0.1_1
+pipx	Formula/p/pipx.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.19.4	1.20.0
+protobuf	Formula/p/protobuf.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	36.2	37.0
+qtgrpc	Formula/q/qtgrpc.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	6.12.1	6.12.1_1
+s2n	Formula/s/s2n.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	1.7.15	1.7.16
+sdl2-compat	Formula/s/sdl2-compat.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	2.32.74	2.32.76
+uv	Formula/u/uv.rb	2d48f6ae14c9d043dc13a2a6f8dcfff614adb73c	0.13.14	0.13.15
