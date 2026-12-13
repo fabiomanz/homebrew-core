@@ -16,13 +16,8 @@ class Ghc < Formula
   end
 
   bottle do
-    rebuild 2
-    manifest_sha256 "9f1e51a388101053b6b4b4dcab87abce8419ed1717c1747e01ac1175a224cf7b"
-    sha256 cellar: :any, arm64_golden_gate: "565e34ed6aaf94070fcf84defa03abf37620c607723ea3e0006c6cebe0ec0b9f"
-    sha256 cellar: :any, arm64_tahoe:       "afad614e81870036199afea206de2a130b8893d06080a1bcd28195ec6133f0d9"
-    sha256 cellar: :any, arm64_sequoia:     "689105ca6a343e2bab6fe1176897b89df71ade2cc7d34477cd87d0b15a55fae7"
-    sha256               arm64_linux:       "8960b5ec839b7dbd686066e64419d067e8bbc89c71df58d665d9d7ffaeeae96e"
-    sha256               x86_64_linux:      "a91f67625b2e2af67b1bb931b7cf7544630b086aa63ca9a4031d33c8cda80a75"
+    root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
+    sha256 cellar: :any, tahoe: "672d96abbe5cc76b1580723e3c4acac759c6bfe1f61268d5cbce480bf3cff788"
   end
 
   depends_on "autoconf" => :build

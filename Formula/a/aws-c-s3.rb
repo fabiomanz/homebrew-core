@@ -4,11 +4,12 @@ class AwsCS3 < Formula
   url "https://github.com/awslabs/aws-c-s3/archive/refs/tags/v1.5.3.tar.gz"
   sha256 "9069da9247ccc121e04af3681e95650d76e358643320e3e94da67046a5d17131"
   license "Apache-2.0"
+  revision 1
   compatibility_version 8
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "a68e1c8ff9f0d45d95a7da8c51bfba6e5ecd902cd2410b54dbec2308f76daf17"
+    sha256 cellar: :any, tahoe: "94f3cdc7d89967b5538a274f4730332d906a6dd03577825f3c3538e4162a0a94"
   end
 
   depends_on "cmake" => :build

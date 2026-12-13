@@ -1,8 +1,8 @@
 class Cppcheck < Formula
   desc "Static analysis of C and C++ code"
   homepage "https://sourceforge.net/projects/cppcheck/"
-  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.22.0.tar.gz"
-  sha256 "d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b"
+  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.23.0.tar.gz"
+  sha256 "ea25fe22db2b8570f8a08b38ffd1d669ef08428a84e64a22089e5a9c5a1d17b6"
   license "GPL-3.0-or-later"
   head "https://github.com/cppcheck-opensource/cppcheck.git", branch: "main"
 
@@ -16,11 +16,11 @@ class Cppcheck < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "df25e5b5b73f5605a08816a66258b4e38e15af00b6f143c883fe1928c159f602"
+    sha256 tahoe: "6d9276ef5e2450e93722b39be083fd645dbe55028e569cd818d2cdc32fa4c8cb"
   end
 
   depends_on "cmake" => :build
-  depends_on "python@3.14" => [:build, :test]
+  depends_on "python@3.15" => [:build, :test]
   depends_on "tinyxml2"
 
   uses_from_macos "libxml2" => :build

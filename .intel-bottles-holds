@@ -1,20 +1,9 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
 apr-util	Formula/a/apr-util.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.6.5_1	1.6.6
-aws-c-auth	Formula/a/aws-c-auth.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.1.0	1.2.0
-aws-c-http	Formula/a/aws-c-http.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.3.1	1.3.2
-aws-c-s3	Formula/a/aws-c-s3.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.5.3	1.5.3_1
 awscli	Formula/a/awscli.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.43.5	2.43.7_1
-cppcheck	Formula/c/cppcheck.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.22.0	2.23.0
 curl	Formula/c/curl.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	8.23.0	8.24.0
-faac	Formula/f/faac.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.2	3.0.1
 faad2	Formula/f/faad2.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.11.4	2.12.0
-frei0r	Formula/f/frei0r.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	3.9.0	3.9.1
 gstreamer	Formula/g/gstreamer.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.28.10	1.28.10_1
 librist	Formula/lib/librist.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	0.2.20	0.2.21
 mysql	Formula/m/mysql.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	26.10.0.1	26.10.0.1_1
-pipx	Formula/p/pipx.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.19.4	1.21.2
-protobuf	Formula/p/protobuf.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	36.2	37.0
 qtgrpc	Formula/q/qtgrpc.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	6.12.1	6.12.1_1
-s2n	Formula/s/s2n.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.7.15	1.7.16
-sdl2-compat	Formula/s/sdl2-compat.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.32.74	2.32.76
-uv	Formula/u/uv.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	0.13.14	0.13.15
