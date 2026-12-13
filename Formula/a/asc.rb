@@ -1,18 +1,18 @@
 class Asc < Formula
   desc "Fast, lightweight CLI for App Store Connect"
   homepage "https://asccli.sh"
-  url "https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.17.0.tar.gz"
-  sha256 "5fa67015d67055fabc61d42508d982a4e6320edd1bb20e227dc878f7281478f5"
+  url "https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.18.1.tar.gz"
+  sha256 "3ec6d6b4368fce92d93a627f2a1e8cef6d6fc1fb33452189673d13431757e1f9"
   license "MIT"
   head "https://github.com/rorkai/App-Store-Connect-CLI.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0386490f1cb118cf1d8cbd238d2ec5116d4f8b2518d66f330f3a093e675ee096"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e9cc194c7b35cab28c308d10cc20f8ccd9fae0ee1c5bc2a7c966c80a281414f9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b79eef3b6016d25ba7e964924489d238b5a2bebca90a6a0505eb72ec942011de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4594d51e4dd0dd3d640ea36cd7752c730a566746771a3e9f24a4905d0fbf15ac"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a9362ce18b11d302b49a4cc8b0c4900aee6f6ce16e691bc4c29607acb1d021f4"
-    sha256 cellar: :any,                 x86_64_linux:      "2a533d867c6f6f4b33c795d4d1fc2e71f7870fa6a2eb813e2e1e8118f1193257"
+    manifest_sha256 "d85fcb63e0897bdf3ce5b90fb5f8c7388c62a67fd3e4fd5675adafa047b19cc8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "15ac88e4afb41bec9842992ef24188b4d0103190837551b9e1e7955f209cb2f5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1be37183d0f12021cf1565ff0e25a90681e5f2d7341281e15fd9ebbf2f62c2b1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9f2b99450dbc622ccdcb709c966c27d3c4cff58423c133b0e95ddceb4c3ae389"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "43fb8ca46471e368cddaf1423d822e826ea084b2a444827d06e9118e5d12e6d3"
+    sha256 cellar: :any,                 x86_64_linux:      "3731c9df02eb004ebae07ba07843afbb26ec54b73e93bb6c841f846270486050"
   end
 
   depends_on "go" => :build

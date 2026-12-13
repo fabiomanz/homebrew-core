@@ -55,8 +55,7 @@ class Curl < Formula
   allow_network_access! :test
 
   def install
-    archive_version = version.to_s.tr(".", "_")
-    tag_name = "curl-#{archive_version}"
+    tag_name = "curl-#{version.to_s.tr(".", "_")}"
     if build.stable? && stable.mirrors.grep(%r{\Ahttps?://(www\.)?github\.com/}).first.exclude?(tag_name)
       odie "Tag name #{tag_name} is not found in the GitHub mirror URL! " \
            "Please make sure the URL is correct."
@@ -67,10 +66,9 @@ class Curl < Formula
 
     system "autoreconf", "--force", "--install", "--verbose" if build.head?
 
-    openssl_prefix = dep("openssl").opt_prefix
     args = %W[
       --disable-silent-rules
-      --with-ssl=#{openssl_prefix}
+      --with-ssl=#{formula_opt_prefix("openssl@4")}
       --without-ca-bundle
       --without-ca-path
       --with-ca-fallback

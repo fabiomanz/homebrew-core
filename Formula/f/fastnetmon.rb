@@ -4,15 +4,15 @@ class Fastnetmon < Formula
   url "https://github.com/pavel-odintsov/fastnetmon/archive/refs/tags/v1.2.9.tar.gz"
   sha256 "5ecc10791af04fc1fd720a9a113060668426aa798d5b6c3921364213a31a5e9b"
   license "GPL-2.0-only"
-  revision 16
+  revision 19
 
   bottle do
-    manifest_sha256 "63f3b1424357f059b4ddbf83a2de086fb61f3e8452b5e1d321956e6bcf6aea2c"
-    sha256 cellar: :any, arm64_golden_gate: "5171a0aea5cad33ed596bbad8ced72a1bef6c8c37c5a4b0db22ea77f7e2af5b0"
-    sha256 cellar: :any, arm64_tahoe:       "79af6b5aefdca3a2e0534a1300ab49a1ef358241f2910ba79cc711c69e6f3b3a"
-    sha256 cellar: :any, arm64_sequoia:     "bf165844099701863ebad9daa20830d05983cc68d74e30cddd59f089f46eab5a"
-    sha256               arm64_linux:       "8065df4008949729e7a027b9d390c4ca879143a4b584ee056cacdcb7d5d9abb5"
-    sha256               x86_64_linux:      "3e66702b8df660fe83e4ea7c8c6bfce09b4862e2bfb68d16dc462db501557d70"
+    manifest_sha256 "b8d24e559d440e166a5defcb6dd78cfe4f4fd6287384bfccbafec3ce0890b3c9"
+    sha256 cellar: :any, arm64_golden_gate: "a8d17fac7f760bc6abba80bd2b8243e6a60fcec3f4c95fbf518a465ec5c418ad"
+    sha256 cellar: :any, arm64_tahoe:       "4daa683a17c3b52d3967982a0ef6f92e39b246a519f935623f101b40cee27c6e"
+    sha256 cellar: :any, arm64_sequoia:     "a7f012fa0ac4b18f019179d1311f4c30b1089c50ba3c4a45fa47e4232f0d632b"
+    sha256               arm64_linux:       "0c7cb1fa69cc3444bfe0d4b2cdd2bc721b342f2c23a05f298d776f292ab7b60d"
+    sha256               x86_64_linux:      "d382eba5999e634fab0294f70ed6c944f1c58031337077b8d73f8bbd15fff032"
   end
 
   depends_on "cmake" => :build
