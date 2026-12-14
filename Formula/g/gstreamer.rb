@@ -2,6 +2,7 @@ class Gstreamer < Formula
   desc "Development framework for multimedia applications"
   homepage "https://gstreamer.freedesktop.org/"
   license all_of: ["LGPL-2.0-or-later", "LGPL-2.1-or-later", "MIT"]
+  revision 1
   compatibility_version 1
 
   stable do
@@ -26,7 +27,7 @@ class Gstreamer < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "c8210a5b2912038a042d47bdd31a55f8d1a742396131a55812bf1c912fe77e56"
+    sha256 tahoe: "c702e5c9abf8ae8987cfd02f716572c2caf86c2a4ecc4a195a05a4141d2fba23"
   end
 
   head do

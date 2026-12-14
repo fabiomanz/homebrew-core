@@ -2,5 +2,4 @@
 apr-util	Formula/a/apr-util.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.6.5_1	1.6.6
 awscli	Formula/a/awscli.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	2.43.5	2.43.7_1
 curl	Formula/c/curl.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	8.23.0	8.24.0
-gstreamer	Formula/g/gstreamer.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	1.28.10	1.28.10_1
 librist	Formula/lib/librist.rb	b2e8ee0417841e4d04236bcfef64a6b47e745221	0.2.20	0.2.21
