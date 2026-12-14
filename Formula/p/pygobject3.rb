@@ -25,10 +25,14 @@ class Pygobject3 < Formula
 
   uses_from_macos "libffi"
 
-  deny_network_access!
+  def pythons
+    deps.map(&:to_formula)
+        .select { |f| f.name.match?(/^python@\d\.\d+$/) }
+        .map { |f| f.opt_libexec/"bin/python" }
+  end
 
   def install
-    python3_interpreters.each do |python|
+    pythons.each do |python|
       xy = Language::Python.major_minor_version(python)
       builddir = "buildpy#{xy}".delete(".")
       site_packages = prefix/Language::Python.site_packages(python)
@@ -53,7 +57,7 @@ class Pygobject3 < Formula
       assert(31 == GLib.Date.get_days_in_month(GLib.DateMonth.JANUARY, 2000))
     PYTHON
 
-    python3_interpreters.each do |python|
+    pythons.each do |python|
       system python, "test.py"
     end
   end
