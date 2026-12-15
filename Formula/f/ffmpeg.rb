@@ -7,6 +7,7 @@ class Ffmpeg < Formula
   # to configure to activate them. In this case, FFmpeg's license changes to GPL v2+.
   # Passing `--enable-version3` changes the license to GPL v3+.
   license "GPL-3.0-or-later"
+  revision 1
   compatibility_version 3
   head "https://github.com/FFmpeg/FFmpeg.git", branch: "master"
 
@@ -17,7 +18,7 @@ class Ffmpeg < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "b289903411f283aee9d1f68b42dd244678099c09325b49edb3c9e200bb7c0304"
+    sha256 tahoe: "b9d7efa5124c9ea1bd049e95b5cc71747092fcaecad1d6c3aee8d363144563c4"
   end
 
   depends_on "pkgconf" => :build
@@ -82,6 +83,8 @@ class Ffmpeg < Formula
       --enable-libx265
       --enable-openssl
     ]
+    # Avoid opportunistic Vulkan support from headers installed for other formulae
+    args << "--disable-vulkan"
 
     if OS.mac?
       # Needs corefoundation, coremedia, corevideo
