@@ -2,7 +2,7 @@ class Gstreamer < Formula
   desc "Development framework for multimedia applications"
   homepage "https://gstreamer.freedesktop.org/"
   license all_of: ["LGPL-2.0-or-later", "LGPL-2.1-or-later", "MIT"]
-  revision 1
+  revision 2
   compatibility_version 1
 
   stable do
@@ -27,7 +27,7 @@ class Gstreamer < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "c702e5c9abf8ae8987cfd02f716572c2caf86c2a4ecc4a195a05a4141d2fba23"
+    sha256 tahoe: "f17dfb05848223679ed5a439058a688da5d61688aec5b62c3b3ebff1505fb8df"
   end
 
   head do
@@ -195,6 +195,7 @@ class Gstreamer < Formula
       -Dgst-plugins-bad:opencv=disabled
       -Dgst-plugins-bad:sctp=enabled
       -Dgst-plugins-bad:sctp-internal-usrsctp=disabled
+      -Dgst-plugins-bad:vulkan=disabled
       -Dgst-plugins-good:soup=enabled
       -Dgst-plugins-rs:closedcaption=enabled
       -Dgst-plugins-rs:dav1d=enabled

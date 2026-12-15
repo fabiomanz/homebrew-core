@@ -1,8 +1,8 @@
 class Imagemagick < Formula
   desc "Tools and libraries to manipulate images in select formats"
   homepage "https://imagemagick.org"
-  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-37/ImageMagick-7.1.2-37.tar.xz"
-  sha256 "c90991757eaff744e6a03be56a6ecbce5d72447f009b1e2e742edaabfab4137f"
+  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz"
+  sha256 "5e0a1e8bee1cf891e543e79c14e2f5debd44a40fe6badf6ae4471fdb20581038"
   license "ImageMagick"
   compatibility_version 3
   head "https://github.com/ImageMagick/ImageMagick.git", branch: "main"
@@ -15,7 +15,7 @@ class Imagemagick < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "de00d65a367dce8feb60675bfc3b608dcae9e3b09cb15860dc54c61b240a75a2"
+    sha256 tahoe: "fc311cbd69836044eac1b30f2455bda9a6097260cc758080beab931d4bb2ed78"
   end
 
   depends_on "pkgconf" => :build
