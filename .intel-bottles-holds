@@ -5,9 +5,6 @@ curl	Formula/c/curl.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	8.23.0	8.24.0
 dart-sdk	Formula/d/dart-sdk.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	3.14.3	3.14.4
 dartaotruntime	Formula/d/dartaotruntime.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	3.14.3	3.14.4
 ggml	Formula/g/ggml.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	1.2.0	1.3.0
-gitlab-runner	Formula/g/gitlab-runner.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	19.6.2	19.7.0
 librist	Formula/lib/librist.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	0.2.20	0.2.21
 librsvg	Formula/lib/librsvg.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	2.63.4_1	2.63.5
-pipx	Formula/p/pipx.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	1.21.4	1.21.5
 qtwebengine	Formula/q/qtwebengine.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	6.140.0	6.140.1
-uv	Formula/u/uv.rb	e389c78269eb1e991a35d7309f2eb8929d7342b5	0.13.15	0.13.16

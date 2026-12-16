@@ -2,8 +2,8 @@ class GitlabRunner < Formula
   desc "Official GitLab CI runner"
   homepage "https://gitlab.com/gitlab-org/gitlab-runner"
   url "https://gitlab.com/gitlab-org/gitlab-runner.git",
-      tag:      "v19.6.2",
-      revision: "ea3e7b9e312160a50e1df27eb9449575d738b63d"
+      tag:      "v19.7.0",
+      revision: "9436a8e29771a01adc66d3c73ce1d4781aa3e036"
   license "MIT"
   head "https://gitlab.com/gitlab-org/gitlab-runner.git", branch: "main"
 
@@ -14,7 +14,7 @@ class GitlabRunner < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, tahoe: "dd6aac96b4709b7f513ebe8930157370d305c83335adefc4bef0f9bc91d223fa"
+    sha256 cellar: :any_skip_relocation, tahoe: "597d6ca22e318d46aa65f5e63cc478f782336f875b94f0eac7cd9238e29473f2"
   end
 
   depends_on "go" => :build

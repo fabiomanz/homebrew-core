@@ -14,12 +14,8 @@ class Librealsense < Formula
   end
 
   bottle do
-    manifest_sha256 "da02a9212e4a957c6ea4bca7d40525c0dba85d0f0d10a01865eaa305322fd69b"
-    sha256 cellar: :any, arm64_golden_gate: "a6ff40e0ab5bc1fe4efc13afa08a5ab8d43aa488487bf656a4c65618bba3e2ac"
-    sha256 cellar: :any, arm64_tahoe:       "27402679e911de27899a3643b3a7c96d98a62a31832571423d86303b6af35d4f"
-    sha256 cellar: :any, arm64_sequoia:     "9b63d4c8a4da48c187c02ac0cac498af0892f803cc805aec179683da292c93e3"
-    sha256 cellar: :any, arm64_linux:       "f2fcd91c0d0a1c6902421b11762342db70f7c2d16e7ffdf2ea76594991702a7d"
-    sha256 cellar: :any, x86_64_linux:      "8bde07365aaa099b1241047f3baf40cedaeabd9441b10e7c2d1353decf7cdfe9"
+    root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
+    sha256 cellar: :any, tahoe: "2c1d0d26c6a5c2eedd72b985f9a7227126c823baf3099248138004c0a3122207"
   end
 
   depends_on "cmake" => :build
