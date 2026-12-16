@@ -2,8 +2,8 @@ class Glab < Formula
   desc "Open-source GitLab command-line tool"
   homepage "https://gitlab.com/gitlab-org/cli"
   url "https://gitlab.com/gitlab-org/cli.git",
-    tag:      "v1.139.0",
-    revision: "98e158fceb0268f14ba088c85194a0d1db9c856e"
+    tag:      "v1.140.0",
+    revision: "4f7fcdcd05f877a586ed541e6e19a3395c7d5c1c"
   license "MIT"
   compatibility_version 1
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
@@ -12,7 +12,7 @@ class Glab < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, tahoe: "776dbe15d334f1485e87c03cc6a8ef86155c9dd694df7a05974eb13da86640b7"
+    sha256 cellar: :any_skip_relocation, tahoe: "f37336bb7b4c3fb627fd163bf3f47e922e6d7e9ca05d8638c495a4dd55e9dcad"
   end
 
   depends_on "go" => :build
@@ -29,6 +29,9 @@ class Glab < Formula
     system "make"
     bin.install "bin/glab"
     generate_completions_from_executable(bin/"glab", "completion", "--shell")
+
+    system "make", "manpage"
+    man1.install buildpath.glob("share/man/man1/*.1")
   end
 
   test do
