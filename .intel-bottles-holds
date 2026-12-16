@@ -6,4 +6,3 @@ dart-sdk	Formula/d/dart-sdk.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	3.14.3	3
 dartaotruntime	Formula/d/dartaotruntime.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	3.14.3	3.14.4
 librist	Formula/lib/librist.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	0.2.20	0.2.21
 qtwebengine	Formula/q/qtwebengine.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	6.140.0	6.140.1
-yt-dlp	Formula/y/yt-dlp.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	2026.12.6	2026.12.12
