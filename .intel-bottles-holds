@@ -1,6 +1,13 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	c676576655c7f131f7424aaaf09d3b17bd3fb24f	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	c676576655c7f131f7424aaaf09d3b17bd3fb24f	2.43.5	2.43.7_1
-curl	Formula/c/curl.rb	c676576655c7f131f7424aaaf09d3b17bd3fb24f	8.23.0	8.24.0
-librist	Formula/lib/librist.rb	c676576655c7f131f7424aaaf09d3b17bd3fb24f	0.2.20	0.2.21
-yt-dlp	Formula/y/yt-dlp.rb	c676576655c7f131f7424aaaf09d3b17bd3fb24f	2026.12.6	2026.12.12
+apr-util	Formula/a/apr-util.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	2.43.5	2.44.1
+curl	Formula/c/curl.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	8.23.0	8.24.0
+dart-sdk	Formula/d/dart-sdk.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	3.14.3	3.14.4
+dartaotruntime	Formula/d/dartaotruntime.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	3.14.3	3.14.4
+glab	Formula/g/glab.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	1.139.0	1.140.0
+libgit2	Formula/lib/libgit2.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	1.9.7_3	1.9.8
+libomp	Formula/lib/libomp.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	23.1.7	23.1.8
+librist	Formula/lib/librist.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	0.2.20	0.2.21
+pipx	Formula/p/pipx.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	1.21.3	1.21.4
+qtwebengine	Formula/q/qtwebengine.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	6.140.0	6.140.1
+yt-dlp	Formula/y/yt-dlp.rb	5f625e33de3ab3ce2d2e396b5719a62f17ddd9a0	2026.12.6	2026.12.12
