@@ -1,8 +1,8 @@
 class Gh < Formula
   desc "GitHub command-line tool"
   homepage "https://cli.github.com/"
-  url "https://github.com/cli/cli/archive/refs/tags/v2.107.0.tar.gz"
-  sha256 "ad3c9d7e9c307940753d0c7121563e33e5c1f7d5912f3a6cdba97c2cbce9b2b6"
+  url "https://github.com/cli/cli/archive/refs/tags/v2.108.0.tar.gz"
+  sha256 "930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99"
   license "MIT"
   compatibility_version 1
   head "https://github.com/cli/cli.git", branch: "trunk"
@@ -14,7 +14,7 @@ class Gh < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, tahoe: "830236572998dd46cfb827b3666b404bc806fa890ac4b9e95848469d5334101c"
+    sha256 cellar: :any_skip_relocation, tahoe: "1525a2d60e6e356019334a65af7620a73e1236605840913f9466140f13c0ce84"
   end
 
   depends_on "go" => :build

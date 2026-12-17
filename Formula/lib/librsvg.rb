@@ -1,10 +1,9 @@
 class Librsvg < Formula
   desc "Library to render SVG files using Cairo"
   homepage "https://wiki.gnome.org/Projects/LibRsvg"
-  url "https://download.gnome.org/sources/librsvg/2.63/librsvg-2.63.4.tar.xz"
-  sha256 "31f07d9350dad3f8964fd613c31309ac160fdef13dfac59df6fd082de78d6e8f"
+  url "https://download.gnome.org/sources/librsvg/2.63/librsvg-2.63.5.tar.xz"
+  sha256 "66c5f04477d5a7b12da2d14fc7d7f4773b43ad3db77746d97d5d4c53c9858b2d"
   license "LGPL-2.1-or-later"
-  revision 1
   compatibility_version 1
   head "https://gitlab.gnome.org/GNOME/librsvg.git", branch: "main"
 
@@ -18,7 +17,7 @@ class Librsvg < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "9aa00cc6895d9459afbf33ba3685906d3266fe89f0e03eb98dfff90e0a21aa7c"
+    sha256 cellar: :any, tahoe: "a52bbd74c51cf6fe7ee996e7d11decd8bb5acb1811a06e0069b57f90385a1e06"
   end
 
   depends_on "cargo-c" => :build
@@ -55,6 +54,9 @@ class Librsvg < Formula
     # Set `RPATH` since `cargo-c` doesn't seem to.
     rpath_flags = [rpath, rpath(source: gdk_pixbuf_moduledir)].map { |rp| "-rpath,#{rp}" }
     ENV.append_to_rustflags "--codegen link-args=-Wl,#{rpath_flags.join(",")}" if OS.mac?
+
+    # Stop meson from dropping `HOMEBREW_PREFIX/lib` from the library `RPATH`
+    ENV.append "LDFLAGS", "-Wl,-rpath,#{HOMEBREW_PREFIX}/lib" if OS.linux?
 
     # disable updating gdk-pixbuf cache, we will do this manually in post_install
     # https://github.com/Homebrew/homebrew/issues/40833
