@@ -2,8 +2,8 @@ class Vim < Formula
   desc "Vi 'workalike' with many additional features"
   homepage "https://www.vim.org/"
   # vim should only be updated once a day
-  url "https://github.com/vim/vim/archive/refs/tags/v9.2.1536.tar.gz"
-  sha256 "09da98db231b37235f0f87c275d6dab18912c681e96848c56564374eb56ca6b0"
+  url "https://github.com/vim/vim/archive/refs/tags/v9.2.1541.tar.gz"
+  sha256 "27263b1cb875c93b34764b97deeb8ffd4e1766fff0d08800b920b4860ab9c91b"
   license "Vim"
   compatibility_version 1
   head "https://github.com/vim/vim.git", branch: "master"
@@ -21,20 +21,22 @@ class Vim < Formula
   end
 
   bottle do
-    manifest_sha256 "4af7ed4b1dce6318e7d39b61b15b3fe1f2bf0456e78dabe9c49489191b6371d9"
-    sha256 arm64_golden_gate: "44aebe94dade483e4a2033b81a24444f522d616d8a3d9d8f6844b5f90c6ad428"
-    sha256 arm64_tahoe:       "5374334fcf961d6a7b7a55a8dbd01c6902edd597e93610d69bb48c21992dfdaf"
-    sha256 arm64_sequoia:     "d3065f8abc94ef662448914e56a1376d14cf63be96dc3ff1d7a563a2966dafdf"
-    sha256 arm64_linux:       "e973afe9648afc20721759666a50abfa23a081e4d1efa753a630cd1b45961888"
-    sha256 x86_64_linux:      "508f8805e77b3e228a01199f11a1b4b318e422d33aca2da7f2548c0ae037fdbe"
+    manifest_sha256 "fd080ac37d5386a5dffdd063aea754ec2228712bd53d51baa16bcb069659ae29"
+    sha256 arm64_golden_gate: "b69533fd8f4b89e6254af79f6286cbd29d8eda971d019b89c24d0b905e35abb8"
+    sha256 arm64_tahoe:       "6b7172d03eefda3ce3efd236bbe2041fb01997d28bffe5f6643a6271d25dd1df"
+    sha256 arm64_sequoia:     "7ab1783f0bafadd0c6b72891512719c3cabdfbf680399d447b8026ac92e392f3"
+    sha256 arm64_linux:       "3cfc3e612e8e2b0547b0941a4496685f175096490446f3d266e41f7688111528"
+    sha256 x86_64_linux:      "ce11e43946ccce7e83e8c5e183835da4f5548f062b6fa046e2da475be4b57100"
   end
 
   depends_on "gettext" => :build
   depends_on "lua" => [:build, :test]
+  depends_on "pkgconf" => :build
   depends_on "python@3.15" => [:build, :test]
   depends_on "ruby" => [:build, :test]
   depends_on "libsodium"
   depends_on "ncurses"
+  depends_on "pixman"
 
   uses_from_macos "perl" => [:build, :test]
 
@@ -76,6 +78,7 @@ class Vim < Formula
                           "--with-compiledby=Homebrew",
                           "--enable-cscope",
                           "--enable-terminal",
+                          "--enable-pixman",
                           "--enable-perlinterp#{perl_linkage}",
                           "--enable-python3interp=dynamic",
                           "--enable-rubyinterp=dynamic",
@@ -106,7 +109,10 @@ class Vim < Formula
     VIM
     system bin/"vim", "-T", "dumb", "-s", "commands.vim", "test.txt"
     assert_equal "hello perl\nhello ruby\nhello python3\nhello lua", File.read("test.txt").chomp
-    assert_match "+gettext", shell_output("#{bin}/vim --version")
-    assert_match "+sodium", shell_output("#{bin}/vim --version")
+    features = shell_output("#{bin}/vim --version").split
+    assert_includes features, "+gettext"
+    assert_includes features, "+image"
+    assert_includes features, "+image_popup"
+    assert_includes features, "+sodium"
   end
 end
