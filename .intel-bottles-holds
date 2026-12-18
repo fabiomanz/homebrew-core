@@ -6,5 +6,4 @@ dart-sass	Formula/d/dart-sass.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	1.109.
 dart-sdk	Formula/d/dart-sdk.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	3.14.3	3.14.4
 dartaotruntime	Formula/d/dartaotruntime.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	3.14.3	3.14.4
 librist	Formula/lib/librist.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	0.2.20	0.2.21
-qemu	Formula/q/qemu.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	11.1.4	11.2.0
 qtwebengine	Formula/q/qtwebengine.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	6.140.0	6.140.1
