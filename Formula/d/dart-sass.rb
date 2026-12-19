@@ -1,8 +1,8 @@
 class DartSass < Formula
   desc "Reference implementation of Sass, written in Dart"
   homepage "https://sass-lang.com/dart-sass"
-  url "https://github.com/sass/dart-sass/archive/refs/tags/1.109.0.tar.gz"
-  sha256 "af600b2934d89a68dd820006ca33df70fe31a6a0492e38b03cc287b82d545d60"
+  url "https://github.com/sass/dart-sass/archive/refs/tags/2.2.0.tar.gz"
+  sha256 "f2e7df29505f0420769accae34896b5def0b4b543dbdadd37abcf10c78cb0925"
   license "MIT"
   compatibility_version 1
 
@@ -14,19 +14,16 @@ class DartSass < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "c881e22eb66f39f5b40fe0e2f7ecb31e6008e9f082136a9f47352dc961c9458f"
+    sha256 cellar: :any, tahoe: "a78041c945d0b410b76efce245006bfa2aff63fe059b479cb3623730a938983f"
   end
 
   depends_on "buf" => :build
   depends_on "dart-sdk" => :build
   depends_on "dartaotruntime"
 
-  # 1.107.0 needs `fatal_deprecation_except` from sass/sass main, which is not
-  # in a tagged embedded protocol release yet (EMBEDDED_PROTOCOL_VERSION is still 3.3.0)
   resource "language" do
-    url "https://github.com/sass/sass/archive/53e8d7548be7dc56b13e6914a82eedd69f0bd719.tar.gz"
-    version "3.3.0"
-    sha256 "f639f6ff603d89bd190bdf215b5caf4d11a29680db9f8c810782c888f36b5de8"
+    url "https://github.com/sass/sass/archive/refs/tags/embedded-protocol-3.4.0.tar.gz"
+    sha256 "fc83f0ba13ecd5fee23566aa7372b8c5a369a8cc4840cb7fd4d8f2c752480c9b"
 
     livecheck do
       url :url
@@ -34,13 +31,18 @@ class DartSass < Formula
     end
   end
 
-  def install
+  deny_network_access!
+
+  def fetch
     ENV["PUB_ENVIRONMENT"] = "homebrew:sass"
     ENV["DART_SUPPRESS_ANALYTICS"] = "true"
 
     (buildpath/"build/language").install resource("language")
 
     system "dart", "pub", "get"
+  end
+
+  def install
     with_env(UPDATE_SASS_PROTOCOL: "false") do
       system "dart", "run", "grinder", "protobuf"
     end

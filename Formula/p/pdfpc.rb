@@ -7,12 +7,8 @@ class Pdfpc < Formula
   head "https://github.com/pdfpc/pdfpc.git", branch: "master"
 
   bottle do
-    manifest_sha256 "2a0203b5a33fc94b406bcc6fabc806bf970e2ad14c094fa1ec38e6ac2aa1db70"
-    sha256 arm64_golden_gate: "5177a7c12c0c8d044649ca2d0ea7bf58f120f3b4306cedb0263e6d5ec23b9ba8"
-    sha256 arm64_tahoe:       "fd80af9d96fc25eb1ab79ac77b507a113222e8c127bf8debb8f9f749d17e0cd7"
-    sha256 arm64_sequoia:     "5a0cf68f6a7665cfd697abf1898311c473f0307cf7b93c80ec2b51679613c015"
-    sha256 arm64_linux:       "fbe1e4b8759a6343ec8310aa8883b7403e27dbe88b88e37d00887b34c94f50cf"
-    sha256 x86_64_linux:      "1d58b8b463fb1aeadd7e4551f8cfaae723f84c35199751dbb6a0dbcdb34d820a"
+    root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
+    sha256 tahoe: "f984c2872330d453da07cb904e37a59c0e73993c95f5c56be58ccf08aca92a27"
   end
 
   depends_on "cmake" => :build

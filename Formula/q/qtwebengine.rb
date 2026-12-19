@@ -3,9 +3,9 @@ class Qtwebengine < Formula
 
   desc "Provides functionality for rendering regions of dynamic web content"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qtwebengine/6.140/6.140.0/src/qtwebengine-everywhere-src-6.140.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qtwebengine/6.140/6.140.0/src/qtwebengine-everywhere-src-6.140.0.tar.xz"
-  sha256 "82352854a1d01dfe6abeefaf023554e4722c1d7df48ba3ce0078f6c0a9c7e1a3"
+  url "https://download.qt.io/official_releases/qtwebengine/6.140/6.140.1/src/qtwebengine-everywhere-src-6.140.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qtwebengine/6.140/6.140.1/src/qtwebengine-everywhere-src-6.140.1.tar.xz"
+  sha256 "41178e50c07c5c2d33e6852b7eca50a45124a492872fc0cad6ad056cb4e6f9d3"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qwebengine_convert_dict; QtWebEngineProcess
@@ -36,13 +36,14 @@ class Qtwebengine < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "9e8b9ae9f807315e1c7a609f533c9588346b4d5fea3913ea248ba81012b30dc9"
+    sha256 cellar: :any, tahoe: "a196e4626736b177c57ec8414fe6e2c921ea6c2f6110ae9860b48f4ca6878ca8"
   end
 
   depends_on "cmake" => [:build, :test]
   depends_on "ninja" => :build
   depends_on "node" => :build
   depends_on "pkgconf" => [:build, :test]
+  depends_on "python-setuptools" => :build
   depends_on "python@3.15" => :build
   depends_on "qttools" => :build
 
@@ -109,8 +110,14 @@ class Qtwebengine < Formula
     depends_on "zlib-ng-compat"
   end
 
+  # For build-only html5lib. Also adding flit-core to build webencodings
   pypi_packages package_name:   "",
-                extra_packages: "html5lib"
+                extra_packages: %w[flit-core html5lib]
+
+  resource "flit-core" do
+    url "https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz"
+    sha256 "84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460"
+  end
 
   resource "html5lib" do
     url "https://files.pythonhosted.org/packages/ac/b6/b55c3f49042f1df3dcd422b7f224f939892ee94f22abcf503a9b7339eaf2/html5lib-1.1.tar.gz"
@@ -152,9 +159,11 @@ class Qtwebengine < Formula
     type :unofficial # cherry-picked from V8 but not in Qt yet
   end
 
+  deny_network_access!
+
   def install
     venv = virtualenv_create(buildpath/"venv", python3)
-    venv.pip_install resources
+    venv.pip_install resources, build_isolation: false
     ENV.prepend_path "PYTHONPATH", venv.site_packages
 
     # Allow -march options to be passed through as Chromium builds runtime
