@@ -1,9 +1,14 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	2.43.5	2.44.3
-curl	Formula/c/curl.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	8.23.0	8.24.0
-dart-sass	Formula/d/dart-sass.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	1.109.0	2.1.0
-dart-sdk	Formula/d/dart-sdk.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	3.14.3	3.14.4
-dartaotruntime	Formula/d/dartaotruntime.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	3.14.3	3.14.4
-librist	Formula/lib/librist.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	0.2.20	0.2.21
-qtwebengine	Formula/q/qtwebengine.rb	21f66cebc34a426554383ae66979a39e17b4d5a5	6.140.0	6.140.1
+apr-util	Formula/a/apr-util.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	2.43.5	2.44.5
+cmake	Formula/c/cmake.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	4.5.1	4.5.2
+curl	Formula/c/curl.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	8.23.0	8.24.0
+dart-sass	Formula/d/dart-sass.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	1.109.0	2.2.0
+dart-sdk	Formula/d/dart-sdk.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	3.14.3	3.14.4
+dartaotruntime	Formula/d/dartaotruntime.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	3.14.3	3.14.4
+glib	Formula/g/glib.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	2.90.2	2.90.3
+hadolint	Formula/h/hadolint.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	2.16.1	2.17.0
+iperf3	Formula/i/iperf3.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	3.22.1	3.22.2
+librist	Formula/lib/librist.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	0.2.20	0.2.21
+pipx	Formula/p/pipx.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	1.21.5	1.21.8
+qtwebengine	Formula/q/qtwebengine.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	6.140.0	6.140.1
