@@ -1,8 +1,8 @@
 class Iperf3 < Formula
   desc "Update of iperf: measures TCP, UDP, and SCTP bandwidth"
   homepage "https://github.com/esnet/iperf"
-  url "https://downloads.es.net/pub/iperf/iperf-3.22.1.tar.gz"
-  sha256 "de018b5252e2a7068c89fac8b35a295d83334f2b7814aa9532a2a8107b04a4a9"
+  url "https://downloads.es.net/pub/iperf/iperf-3.22.2.tar.gz"
+  sha256 "b9c1cc6c7e16152e0fff7921bd3a88d9d242c4670edf4df6ef815e89d9b260a4"
   license "BSD-3-Clause"
 
   livecheck do
@@ -12,7 +12,7 @@ class Iperf3 < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "667ffcfae5980ec1c6dcb81467c8d3ebb5ee8f11e776707bcfb77ab1654359e3"
+    sha256 cellar: :any, tahoe: "232b060594cce2033a9405d0e053929873a27cb098c489f39cf4f1cb8c465221"
   end
 
   head do
@@ -29,9 +29,10 @@ class Iperf3 < Formula
 
   def install
     system "./bootstrap.sh" if build.head?
+    openssl_prefix = dep("openssl").opt_prefix
     system "./configure", "--disable-silent-rules",
                           "--disable-profiling",
-                          "--with-openssl=#{formula_opt_prefix("openssl@4")}",
+                          "--with-openssl=#{openssl_prefix}",
                           *std_configure_args
     system "make", "clean" # there are pre-compiled files in the tarball
     system "make", "install"
@@ -39,11 +40,9 @@ class Iperf3 < Formula
 
   test do
     port = free_port
-    pid = spawn bin/"iperf3", "--server", "--port", port.to_s
-    sleep 1
-    assert_match "Bitrate", shell_output("#{bin}/iperf3 --client 127.0.0.1 --port #{port} --time 1")
-  ensure
-    Process.kill("SIGINT", pid)
-    Process.wait(pid)
+    with_test_process(bin/"iperf3", "--server", "--port", port.to_s, signal: "INT") do
+      sleep 1
+      assert_match "Bitrate", shell_output("#{bin}/iperf3 --client 127.0.0.1 --port #{port} --time 1")
+    end
   end
 end
