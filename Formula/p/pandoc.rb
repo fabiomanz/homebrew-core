@@ -1,15 +1,15 @@
 class Pandoc < Formula
   desc "Swiss-army knife of markup format conversion"
   homepage "https://pandoc.org/"
-  url "https://github.com/jgm/pandoc/archive/refs/tags/3.14.tar.gz"
-  sha256 "e4c4292642531b94793c2f5dea38f3b8d5424b2d048818a4d047f8b8320b999a"
+  url "https://github.com/jgm/pandoc/archive/refs/tags/3.15.tar.gz"
+  sha256 "c41e209961b9efa4323996253178e2f649920c780539de7f4625db49c31cbb50"
   license "GPL-2.0-or-later"
-  compatibility_version 10
+  compatibility_version 11
   head "https://github.com/jgm/pandoc.git", branch: "main"
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "614e5c2c82a5b98fb340e3820a1213bf119b54bdcc373fe015e953d56a424913"
+    sha256 cellar: :any, tahoe: "0191b23266d38baf7d219e07f32868d0637c3d7d912637077d3bb117b3f3fb03"
   end
 
   depends_on "cabal-install" => :build
@@ -23,14 +23,19 @@ class Pandoc < Formula
     depends_on "zlib-ng-compat"
   end
 
-  allow_network_access! :build
+  deny_network_access!
+
+  def fetch
+    # Disable bundled zlib
+    inreplace "cabal.project", "flags: +bundled-c-zlib", "flags: -bundled-c-zlib"
+
+    system "cabal", "v2-configure", "--constraint=pandoc +http"
+    system "cabal", "v2-update"
+    system "cabal", "v2-install", "--only-download", *std_cabal_v2_args, "pandoc-cli"
+  end
 
   def install
-    # Workaround to build aeson with GHC 9.14, https://github.com/haskell/aeson/issues/1155
-    args = ["--allow-newer=base,containers,template-haskell", "--constraint=pandoc +http"]
-
-    system "cabal", "v2-update"
-    system "cabal", "v2-install", *args, *std_cabal_v2_args, "pandoc-cli"
+    system "cabal", "v2-install", *std_cabal_v2_args, "pandoc-cli"
     generate_completions_from_executable(bin/"pandoc", "--bash-completion",
                                          shells: [:bash], shell_parameter_format: :none)
     man1.install "pandoc-cli/man/pandoc.1"
