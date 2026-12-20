@@ -1,8 +1,8 @@
 class Aqua < Formula
   desc "Declarative CLI Version manager"
   homepage "https://aquaproj.github.io/"
-  url "https://github.com/aquaproj/aqua/archive/refs/tags/v2.66.4.tar.gz"
-  sha256 "6a313f58c14c22e3533ee807203d57585b68e149e8b4bf99bdb173277dd164e9"
+  url "https://github.com/aquaproj/aqua/archive/refs/tags/v2.66.6.tar.gz"
+  sha256 "a28c26fbcf08369e87b5c75aa4ea2f9835f71b03fda60ccfb953799ee001e111"
   license "MIT"
   head "https://github.com/aquaproj/aqua.git", branch: "main"
 
@@ -15,12 +15,12 @@ class Aqua < Formula
   end
 
   bottle do
-    manifest_sha256 "54b5418e1670d2d50ad60d18fb2b8679ab36f34975fa9368394d78b0ab4fdee4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9df09f3f643552c184d0e20886a6ac24ecb230468de6ad452d24f600956c2da9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9df09f3f643552c184d0e20886a6ac24ecb230468de6ad452d24f600956c2da9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9df09f3f643552c184d0e20886a6ac24ecb230468de6ad452d24f600956c2da9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6d8d72d1892e6b18ed99b806e3e7ee397fe80a288e8f1a6569e8cce15f30c9e6"
-    sha256 cellar: :any,                 x86_64_linux:      "ef1ffb203f947e8ba8fbbcf7a09c0fcbc334470ed632139c85610da17b02d8d1"
+    manifest_sha256 "838b4e3f15fb0c7b5c70e740fd4308a5763913f9168662bf1c86ac5c0c785689"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d45fe56c600a0e3aa5d0c2d1624a76d5ddb2271fbfcd38cb03c8b8f10d373666"
+    sha256 cellar: :any,                 x86_64_linux:      "2e97285df34f231483f0c58eccd6fa1dd6fe4d05e557392182c8db7c4726ea5a"
   end
 
   depends_on "go" => :build

@@ -23,19 +23,14 @@ class Pandoc < Formula
     depends_on "zlib-ng-compat"
   end
 
-  deny_network_access!
-
-  def fetch
-    # Disable bundled zlib
-    inreplace "cabal.project", "flags: +bundled-c-zlib", "flags: -bundled-c-zlib"
-
-    system "cabal", "v2-configure", "--constraint=pandoc +http"
-    system "cabal", "v2-update"
-    system "cabal", "v2-install", "--only-download", *std_cabal_v2_args, "pandoc-cli"
-  end
+  allow_network_access! :build
 
   def install
-    system "cabal", "v2-install", *std_cabal_v2_args, "pandoc-cli"
+    # Workaround to build aeson with GHC 9.14, https://github.com/haskell/aeson/issues/1155
+    args = ["--allow-newer=base,containers,template-haskell", "--constraint=pandoc +http"]
+
+    system "cabal", "v2-update"
+    system "cabal", "v2-install", *args, *std_cabal_v2_args, "pandoc-cli"
     generate_completions_from_executable(bin/"pandoc", "--bash-completion",
                                          shells: [:bash], shell_parameter_format: :none)
     man1.install "pandoc-cli/man/pandoc.1"

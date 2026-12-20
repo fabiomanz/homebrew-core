@@ -1,5 +1,14 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	2.43.5	2.44.5
-curl	Formula/c/curl.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	8.23.0	8.24.0
-librist	Formula/lib/librist.rb	66682fcfcb119af8f3b24b7c950d8ad4435b16c7	0.2.20	0.2.21
+ada-url	Formula/a/ada-url.rb	d6e8563068a73e8315468184797a85eb45305f6e	4.1.1_1	4.1.1_2
+apr-util	Formula/a/apr-util.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	d6e8563068a73e8315468184797a85eb45305f6e	2.43.5	2.44.5
+curl	Formula/c/curl.rb	d6e8563068a73e8315468184797a85eb45305f6e	8.23.0	8.24.0
+libnghttp3	Formula/lib/libnghttp3.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.19.0	1.20.0
+librist	Formula/lib/librist.rb	d6e8563068a73e8315468184797a85eb45305f6e	0.2.20	0.2.21
+merve	Formula/m/merve.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.2.3	1.2.3_1
+node	Formula/n/node.rb	d6e8563068a73e8315468184797a85eb45305f6e	26.15.1	26.15.1_1
+pandoc	Formula/p/pandoc.rb	d6e8563068a73e8315468184797a85eb45305f6e	3.14	3.15
+pcre2	Formula/p/pcre2.rb	d6e8563068a73e8315468184797a85eb45305f6e	10.49	10.50
+simdutf	Formula/s/simdutf.rb	d6e8563068a73e8315468184797a85eb45305f6e	9.5.1	9.6.0
+tesseract	Formula/t/tesseract.rb	d6e8563068a73e8315468184797a85eb45305f6e	5.5.5	5.5.6
+vulkan-headers	Formula/v/vulkan-headers.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.4.363.0	1.4.370.0
