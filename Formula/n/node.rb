@@ -4,6 +4,7 @@ class Node < Formula
   url "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.xz"
   sha256 "d8c56403ffefb6540335541eb03261a3bb107ada6f4f5798b39890f35556e1f7"
   license "MIT"
+  revision 1
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
 
@@ -14,7 +15,7 @@ class Node < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "e87667be966ae6a9ed1f90c3c6b5c3e177a2c57b424e1e9d04d9a122647adf79"
+    sha256 tahoe: "922a06e60709ecb89c850a0c7859234028fd2e4ea51fe1d7bfc140169c91c32f"
   end
 
   depends_on "highway" => :build
