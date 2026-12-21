@@ -453,8 +453,7 @@ class Llvm < Formula
           file_type = Utils.safe_popen_read("file", "--brief", bc_file)
           next false unless file_type.match?(/^LLVM (IR )?bitcode/)
 
-          # Clang defaults to `-O0`, so match the optimisation level of the LTO build.
-          system bin/"clang", "-O3", "-fno-lto", "-Wno-unused-command-line-argument",
+          system bin/"clang", "-fno-lto", "-Wno-unused-command-line-argument",
                               "-x", "ir", bc_file, "-c", "-o", bc_file
           true
         end

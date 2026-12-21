@@ -1,6 +1,11 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	d6e8563068a73e8315468184797a85eb45305f6e	2.43.5	2.44.5
-curl	Formula/c/curl.rb	d6e8563068a73e8315468184797a85eb45305f6e	8.23.0	8.24.0
-librist	Formula/lib/librist.rb	d6e8563068a73e8315468184797a85eb45305f6e	0.2.20	0.2.21
-vulkan-headers	Formula/v/vulkan-headers.rb	d6e8563068a73e8315468184797a85eb45305f6e	1.4.363.0	1.4.370.0
+apr-util	Formula/a/apr-util.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	2.43.5	2.44.5
+curl	Formula/c/curl.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	8.23.0	8.24.0
+libngtcp2	Formula/lib/libngtcp2.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.26.0	1.27.0
+librist	Formula/lib/librist.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	0.2.20	0.2.21
+lld	Formula/l/lld.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	23.1.7	23.1.8
+llvm	Formula/l/llvm.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	23.1.7_1	23.1.8
+merve	Formula/m/merve.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.2.3_1	1.2.4
+pipx	Formula/p/pipx.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.21.8	1.22.0
+vulkan-headers	Formula/v/vulkan-headers.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.4.363.0	1.4.370.0
