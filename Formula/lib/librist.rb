@@ -1,8 +1,8 @@
 class Librist < Formula
   desc "Reliable Internet Stream Transport (RIST)"
   homepage "https://code.videolan.org/rist/"
-  url "https://code.videolan.org/rist/librist/-/archive/v0.2.20/librist-v0.2.20.tar.gz"
-  sha256 "9e40eeb87f014790531ad41326cc271b930a65962e4b15231b301fc59b29fe31"
+  url "https://code.videolan.org/rist/librist/-/archive/v0.2.21/librist-v0.2.21.tar.gz"
+  sha256 "5c0f9f9327c0947eedd965016f9c4987cdf96e621153c74da38d8dc40c65deb2"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://code.videolan.org/rist/librist.git", branch: "master"
@@ -14,7 +14,7 @@ class Librist < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "a9ebbf6c76fdf6966d174183ba40311ab10957d4f8d1e4ab665ee8a3b8d2c87e"
+    sha256 cellar: :any, tahoe: "203d413a465c7839c4dc63f7770ee567a47139e8e8fff628833667f347cb5781"
   end
 
   depends_on "meson" => :build
@@ -26,6 +26,8 @@ class Librist < Formula
   depends_on "libmicrohttpd"
   depends_on "lz4"
   depends_on "nettle"
+
+  deny_network_access!
 
   def install
     ENV.append "LDFLAGS", "-Wl,-rpath,#{rpath}"
