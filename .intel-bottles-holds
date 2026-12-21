@@ -3,5 +3,4 @@ apr-util	Formula/a/apr-util.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.6.5_1	
 awscli	Formula/a/awscli.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	2.43.5	2.44.5
 curl	Formula/c/curl.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	8.23.0	8.24.0
 lld	Formula/l/lld.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	23.1.7	23.1.8
-pipx	Formula/p/pipx.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.21.8	1.22.0
 vulkan-headers	Formula/v/vulkan-headers.rb	898d4cf093751657ecb6b18f4c0ec89fd64dd209	1.4.363.0	1.4.370.0
