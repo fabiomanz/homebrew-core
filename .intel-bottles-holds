@@ -4,5 +4,4 @@ awscli	Formula/a/awscli.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	2.43.5	2.44.
 curl	Formula/c/curl.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	8.23.0	8.24.0
 dart-sass	Formula/d/dart-sass.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	2.2.0	2.3.0
 lld	Formula/l/lld.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	23.1.7	23.1.8
-node	Formula/n/node.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	26.15.1_1	26.15.1_2
 vulkan-headers	Formula/v/vulkan-headers.rb	ed6580be98ee3ffcaad4f7459b239f3ec555cf93	1.4.363.0	1.4.370.0
