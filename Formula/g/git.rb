@@ -25,9 +25,10 @@ class Git < Formula
 
   depends_on "gettext" => :build
   depends_on "pkgconf" => :build
+  # TODO: Replace with `uses_from_macos` once Apple fixes their CA bundle.
+  depends_on "curl"
   depends_on "pcre2"
 
-  uses_from_macos "curl"
   uses_from_macos "expat"
 
   # Don't try to add a libiconv dependency without reading this PR first:
@@ -115,7 +116,8 @@ class Git < Formula
     args += if OS.mac?
       %w[NO_OPENSSL=1 APPLE_COMMON_CRYPTO=1]
     else
-      openssl_prefix = dep("openssl").opt_prefix
+      openssl_prefix = formula_opt_prefix("openssl@4")
+
       %W[NO_APPLE_COMMON_CRYPTO=1 OPENSSLDIR=#{openssl_prefix}]
     end
 
