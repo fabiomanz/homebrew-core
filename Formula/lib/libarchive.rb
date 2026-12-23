@@ -27,11 +27,8 @@ class Libarchive < Formula
   uses_from_macos "expat"
 
   on_linux do
-    depends_on "acl"
     depends_on "zlib-ng-compat"
   end
-
-  deny_network_access!
 
   def install
     args = [

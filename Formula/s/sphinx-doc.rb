@@ -6,7 +6,6 @@ class SphinxDoc < Formula
   url "https://files.pythonhosted.org/packages/64/d4/413466f0be8b1cb0e3e43893a148b96d7462d0923d82b4166b21afc5f30c/sphinx-9.2.0.tar.gz"
   sha256 "90470459f3cab15d9dfed146c71cf77694b0445df17b2e0e69059cb9f7fc9ee4"
   license "BSD-2-Clause"
-  compatibility_version 1
   head "https://github.com/sphinx-doc/sphinx.git", branch: "master"
 
   bottle do
@@ -124,8 +123,6 @@ class SphinxDoc < Formula
     url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
     sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
   end
-
-  allow_network_access! :build
 
   def install
     virtualenv_install_with_resources
