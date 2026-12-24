@@ -74,9 +74,8 @@ class Coreutils < Formula
     ]
 
     if OS.mac?
-      openssl = dep("openssl")
-      ENV.append "CPPFLAGS", "-I#{openssl.opt_include}"
-      ENV.append "LDFLAGS", "-L#{openssl.opt_lib}"
+      ENV.append "CPPFLAGS", "-I#{formula_opt_include("openssl@4")}"
+      ENV.append "LDFLAGS", "-L#{formula_opt_lib("openssl@4")}"
     end
 
     system "./configure", *args, *std_configure_args

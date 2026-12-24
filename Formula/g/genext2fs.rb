@@ -1,19 +1,17 @@
 class Genext2fs < Formula
   desc "Generates an ext2 filesystem as a normal (non-root) user"
   homepage "https://genext2fs.sourceforge.net/"
-  url "https://github.com/bestouff/genext2fs/archive/refs/tags/v1.6.3.tar.gz"
-  sha256 "e3503a5bae3fd4b5b2c2d4f49b5b7f8d08e7accb20ab28c0f9647389b2c8a079"
+  url "https://github.com/bestouff/genext2fs/archive/refs/tags/v1.7.3.tar.gz"
+  sha256 "16ab2c85e7b351946d6f14dc6b94389e313f4526cb653ec56d4c323182a9448d"
   license "GPL-2.0-or-later"
 
   bottle do
-    manifest_sha256 "0794959201f44fe5bd5b9df6f15fbb8ecdd0ee4a02505943f52071f8d52686eb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7ffa223b355e771a691489e6e4c29bf0aa14ed7525152a184393705956af3710"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "19ec4b0b8fb9b9e6b9830566e37b7b0435227cef2ec768cf53548e0a354f0150"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "736e56e7b2f07cc5e22cf4c176c07881b49d6d60e0bc69bdca7e0c46d98dbe3f"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "fb296a5722ab03ecd56a05d609ef08e4bb7ccb047e7b66e73ef42bb112c8e2d6"
-    sha256 cellar: :any_skip_relocation, sonoma:            "7f76028ee1aaf6e66a21b5680833f29a8dc5074691f6d3e1c3eb7df84e85b4d0"
-    sha256 cellar: :any,                 arm64_linux:       "3a56007a9ad692ab51b100f3dc02b47c7915a400d526077d625614e4aa8e6202"
-    sha256 cellar: :any,                 x86_64_linux:      "519507a41e89c153e17884befd473f386d08b782f4280407739529170e1d695b"
+    manifest_sha256 "9cf2a1477d0e1986f8c492c21c612240778c2f4f6bee29f590adb938b0503286"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d45df9f32f7ea7c377979768943d1a34d7e0cb396a8d9f24032a3e396d8e26e1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c5ee6c669b5c81595f92ab6eb7b2b2c93996c190c09c1e123bec7ae394f01f53"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0ff08296cd78f9d6f6e321f62cc294bbfa7d16e560b1aaa5be471827d76958dc"
+    sha256 cellar: :any,                 arm64_linux:       "260626fc1a8138864b43d8f0782b672c02ba80aed3ba0f162038c1a7f9feb2fe"
+    sha256 cellar: :any,                 x86_64_linux:      "6167e1934857ca99f1676276f3ace941bfce7e63cadd0c26f6628c0acc84793a"
   end
 
   depends_on "autoconf" => :build
