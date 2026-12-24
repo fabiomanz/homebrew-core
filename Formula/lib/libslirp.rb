@@ -1,8 +1,8 @@
 class Libslirp < Formula
   desc "General purpose TCP-IP emulator"
   homepage "https://gitlab.freedesktop.org/slirp/libslirp"
-  url "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz"
-  sha256 "8e6419aba575d9b35a188ae3c1f2c4ba5140469100823561122bd890e5b94bae"
+  url "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.9/libslirp-v4.9.9.tar.gz"
+  sha256 "687025a9920bbb2ac22359b7fba0a29f445d2707d40e3177b1c4609f5cadf2e3"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -13,13 +13,15 @@ class Libslirp < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "a2a795ff5ad5e556b7acdac6a65c08b1045a3576a6d7b2b561e0a69ab6b3ae5d"
+    sha256 cellar: :any, tahoe: "ab422266fd9fdc57e5927135e92bd82b430aa42394dfe4d16ee093064e368ca7"
   end
 
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
   depends_on "glib"
+
+  deny_network_access!
 
   def install
     system "meson", "setup", "build", "-Ddefault_library=both", *std_meson_args

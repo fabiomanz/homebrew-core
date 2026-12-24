@@ -2,6 +2,7 @@ class Ruby < Formula
   desc "Powerful, clean, object-oriented scripting language"
   homepage "https://www.ruby-lang.org/"
   license "Ruby"
+  revision 1
   compatibility_version 1
 
   stable do
@@ -13,8 +14,8 @@ class Ruby < Formula
     # The exception is Rubygem security fixes, which mandate updating this
     # formula & the versioned equivalents and bumping the revisions.
     resource "rubygems" do
-      url "https://rubygems.org/rubygems/rubygems-4.1.0.tgz"
-      sha256 "d0483e63c81c1f9c9c236ed4ec1bb0efd196e9aae858cdf4d309a0da51a82a2b"
+      url "https://rubygems.org/rubygems/rubygems-4.1.4.tgz"
+      sha256 "0d022d772dc5c11ca702043ced60fe47261c0040fd0cbc7c01ce136bb1192246"
 
       livecheck do
         url "https://rubygems.org/pages/download"
@@ -30,7 +31,7 @@ class Ruby < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "298c0dd15c1abe1764f5f9fa755d05e01e1f0d97c69ce00813262684c5ca7694"
+    sha256 tahoe: "033275d17dd2acc1d6b69f1d698338a418f0deddbd23b473b42fa6cf13a3eb72"
   end
 
   head do
@@ -67,7 +68,8 @@ class Ruby < Formula
         determine_api_version
       else
         # Best effort guess
-        "#{stable.version.major.to_i}.#{stable.version.minor.to_i + 1}.0+0"
+        next_minor = stable.version.minor.to_i + 1
+        "#{stable.version.major.to_i}.#{next_minor}.0+0"
       end
     else
       "#{version.major.to_i}.#{version.minor.to_i}.0"

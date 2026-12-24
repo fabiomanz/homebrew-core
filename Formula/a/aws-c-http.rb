@@ -1,14 +1,14 @@
 class AwsCHttp < Formula
   desc "C99 implementation of the HTTP/1.1 and HTTP/2 specifications"
   homepage "https://github.com/awslabs/aws-c-http"
-  url "https://github.com/awslabs/aws-c-http/archive/refs/tags/v1.3.2.tar.gz"
-  sha256 "53ba85f1df94d885a84f65d2a4ead0d3a1a440844453168a60934cdeab0c3ac6"
+  url "https://github.com/awslabs/aws-c-http/archive/refs/tags/v1.3.3.tar.gz"
+  sha256 "2baec3b99d0154b2e9d40ae41d823e518b2ae0196268a6644e6b95a04d5da8d7"
   license "Apache-2.0"
   compatibility_version 5
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "5e8653b19eab54c6f7e7c3c29cff264e474ce4535623ecaeefde83aa10a72572"
+    sha256 cellar: :any, tahoe: "d1a66c776749b63d1ef8d25b74e05769a9bb7b0dfd0b3a346ab681c0ddc0dd6a"
   end
 
   depends_on "cmake" => :build

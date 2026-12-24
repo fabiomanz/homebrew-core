@@ -12,12 +12,8 @@ class Fping < Formula
   end
 
   bottle do
-    manifest_sha256 "c7cc8c44bee6dc12d8c54f2788f4c717a763b0887f17d77396211ec5c6fcfe18"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e9eedc8649137ed174ee35203323266f820252dd24de1cac8312c2e2ccfb3db6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e88971707ed4accf58b2fc58320c6ac50ef9c00ab61777480d8c64620349a638"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bdfde14a6a2027fce889628a0807c3b4f9b0b3b52b374b666bc63d937a6754a2"
-    sha256 cellar: :any,                 arm64_linux:       "a136e8179187c630350cfdb42b362a110aafed434732f6666726cf594d9849ba"
-    sha256 cellar: :any,                 x86_64_linux:      "d158f42ca5f0a41990505a29a1feacd4575044408338128524cc3bb35ee1cc07"
+    root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
+    sha256 cellar: :any_skip_relocation, tahoe: "eae7d1e718dd48c976542fcc3673939987b0585902bce3bf2ae9fee7b824d835"
   end
 
   head do
