@@ -1,11 +1,14 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	2973948405bf6036a456694c2117cb9b9a87978c	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	2973948405bf6036a456694c2117cb9b9a87978c	2.43.5	2.44.8
-curl	Formula/c/curl.rb	2973948405bf6036a456694c2117cb9b9a87978c	8.23.0	8.24.0
-curl-impersonate	Formula/c/curl-impersonate.rb	2973948405bf6036a456694c2117cb9b9a87978c	2.4.2	2.5.0
-dart-sass	Formula/d/dart-sass.rb	2973948405bf6036a456694c2117cb9b9a87978c	2.2.0	2.3.0
-dart-sdk	Formula/d/dart-sdk.rb	2973948405bf6036a456694c2117cb9b9a87978c	3.14.4	3.14.5
-dartaotruntime	Formula/d/dartaotruntime.rb	2973948405bf6036a456694c2117cb9b9a87978c	3.14.4	3.14.5
-maturin	Formula/m/maturin.rb	2973948405bf6036a456694c2117cb9b9a87978c	1.16.0	1.17.0
-sphinx-doc	Formula/s/sphinx-doc.rb	2973948405bf6036a456694c2117cb9b9a87978c	9.2.0	9.2.0_1
-vulkan-headers	Formula/v/vulkan-headers.rb	2973948405bf6036a456694c2117cb9b9a87978c	1.4.363.0	1.4.370.0
+apr-util	Formula/a/apr-util.rb	e1cb15fa13437900c4d0cab594d01bace311da88	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	e1cb15fa13437900c4d0cab594d01bace311da88	2.43.5	2.44.8
+curl	Formula/c/curl.rb	e1cb15fa13437900c4d0cab594d01bace311da88	8.23.0	8.24.0
+curl-impersonate	Formula/c/curl-impersonate.rb	e1cb15fa13437900c4d0cab594d01bace311da88	2.4.2	2.5.0
+dart-sass	Formula/d/dart-sass.rb	e1cb15fa13437900c4d0cab594d01bace311da88	2.2.0	2.3.0
+dart-sdk	Formula/d/dart-sdk.rb	e1cb15fa13437900c4d0cab594d01bace311da88	3.14.4	3.14.5
+dartaotruntime	Formula/d/dartaotruntime.rb	e1cb15fa13437900c4d0cab594d01bace311da88	3.14.4	3.14.5
+maturin	Formula/m/maturin.rb	e1cb15fa13437900c4d0cab594d01bace311da88	1.16.0	1.17.0
+mysql	Formula/m/mysql.rb	e1cb15fa13437900c4d0cab594d01bace311da88	26.10.0.1_1	26.10.0.1_2
+protobuf	Formula/p/protobuf.rb	e1cb15fa13437900c4d0cab594d01bace311da88	37.0	37.1
+qtgrpc	Formula/q/qtgrpc.rb	e1cb15fa13437900c4d0cab594d01bace311da88	6.12.1_1	6.12.1_2
+sphinx-doc	Formula/s/sphinx-doc.rb	e1cb15fa13437900c4d0cab594d01bace311da88	9.2.0	9.2.0_1
+vulkan-headers	Formula/v/vulkan-headers.rb	e1cb15fa13437900c4d0cab594d01bace311da88	1.4.363.0	1.4.370.0
