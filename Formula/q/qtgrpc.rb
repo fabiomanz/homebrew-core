@@ -10,7 +10,7 @@ class Qtgrpc < Formula
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qtgrpcgen; qtprotobufgen
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
+  revision 2
   compatibility_version 1
   head "https://code.qt.io/qt/qtgrpc.git", branch: "dev"
 
@@ -20,7 +20,7 @@ class Qtgrpc < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "974781fd187fa84a4ca560544143685849cc1aac8a68153258dd0b72217a42fc"
+    sha256 cellar: :any, tahoe: "fb804a1499fd1d7b3e6224098e5f358229becc54fd5333dd37d0181c15c05739"
   end
 
   depends_on "cmake" => [:build, :test]

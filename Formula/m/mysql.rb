@@ -5,7 +5,7 @@ class Mysql < Formula
   mirror "https://repo.mysql.com/apt/ubuntu/pool/mysql-innovation/m/mysql-community/mysql-community_26.10.0.1.orig.tar.gz"
   sha256 "3d91f6b127ffd2fbd04794c1a11a364a4c73f89c8c44d1e2a07f5661a1b7a46a"
   license "GPL-2.0-only" => { with: "Universal-FOSS-exception-1.0" }
-  revision 1
+  revision 2
   compatibility_version 1
 
   livecheck do
@@ -16,7 +16,7 @@ class Mysql < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "0311ca48044928cb3ea231223736fe691b68d43f5724b59e55b2f788385e9228"
+    sha256 tahoe: "ec2a18bc86039eaa447efee44ae931565352ec0869bdebeff516d394a7c16f9e"
   end
 
   depends_on "bison" => :build
@@ -69,6 +69,9 @@ class Mysql < Formula
     file "Patches/mysql/innobase-char_traits.diff"
     type :unofficial
   end
+
+  # mysql-test-run: *** ERROR: Could not create testcase server port: Permission denied
+  allow_network_access! [:build, :test]
 
   def install
     # Remove bundled libraries other than explicitly allowed below.
@@ -176,7 +179,7 @@ class Mysql < Formula
        - brew services stop mysql@8.4
        - brew services start mysql
 
-      We've installed your MySQL database without a root password. To secure it run:
+      New MySQL databases are created without a root password. To secure yours, run:
           mysql_secure_installation
 
       MySQL is configured to only allow connections from localhost by default
