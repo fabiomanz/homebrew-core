@@ -1,17 +1,14 @@
 class RpdsPy < Formula
-  include Language::Python::Virtualenv
-
   desc "Python bindings to Rust's persistent data structures"
   homepage "https://rpds.readthedocs.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/42/68/3bd46b8a5e01d3c2ebdf9c5e9497912e3fe0cde02bac21a7130ca866e403/rpds_py-2026.9.1.tar.gz"
-  sha256 "4793ef7f78268b124b73fa933440f01d258bbae01de9fa53e9080c9ab0425a12"
+  url "https://files.pythonhosted.org/packages/df/04/a77c9b884034402146cfca306ee4d350f2d42551f21a4b8a31a51755f740/rpds_py-2026.12.2.tar.gz"
+  sha256 "25ef24f80492d603a231817ccbbb31c89807cc871b4cc092f326eb16d2682f81"
   license "MIT"
-  revision 1
   compatibility_version 1
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "09fe96602a7e9d19ba7c6ec5b044b6ffe0d6e36b5bf202d323de29b191002a44"
+    sha256 cellar: :any, tahoe: "7b5e32a0057c625430535877a8ab0fcebad6798a85be3d0d6662e982503f0a1b"
   end
 
   depends_on "maturin" => :build
@@ -19,14 +16,15 @@ class RpdsPy < Formula
   depends_on "python@3.15" => [:build, :test]
   depends_on "rust" => :build
 
-  def pythons
-    deps.map(&:to_formula)
-        .select { |f| f.name.start_with?("python@") }
-        .map { |f| f.opt_libexec/"bin/python" }
+  deny_network_access!
+
+  def fetch
+    # Maturin needs all targets fetched
+    system "cargo", "fetch", "--locked"
   end
 
   def install
-    pythons.each do |python3|
+    python3_interpreters.each do |python3|
       system python3, "-m", "pip", "install", *std_pip_args, "."
     end
   end
@@ -48,7 +46,7 @@ class RpdsPy < Formula
       assert L.rest == List([3, 5])
     PYTHON
 
-    pythons.each do |python3|
+    python3_interpreters.each do |python3|
       system python3, "test.py"
     end
   end

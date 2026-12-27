@@ -1,15 +1,15 @@
 class Faac < Formula
   desc "ISO AAC audio encoder and decoder suite with MP4 muxer and resampler"
   homepage "https://freewareadvancedaudio.github.io"
-  url "https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.1.1.tar.gz"
-  sha256 "606daf51a3ac15b2a269bc5be2a04cd72e214c2de3864bc5d7dcdc3976083005"
+  url "https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.1.2.tar.gz"
+  sha256 "104049c62240d09cf1c98ebf842488dc2cecfccd510aaba36f7ef4cc0d39e6d9"
   license "LGPL-2.1-or-later"
   compatibility_version 4
   head "https://github.com/FreewareAdvancedAudio/faac.git", branch: "master"
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "a7d3d13c9c02830f4111e00b93ed321bb4a04638d910f893e4bb780c2a3aa242"
+    sha256 cellar: :any, tahoe: "c10938915c44c0c1a45a4262276794339f86a429ad028f08a0089b9fcd1ae2ca"
   end
 
   depends_on "meson" => :build
