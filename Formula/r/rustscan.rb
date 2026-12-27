@@ -1,8 +1,8 @@
 class Rustscan < Formula
   desc "Modern Day Portscanner"
   homepage "https://github.com/bee-san/RustScan"
-  url "https://github.com/bee-san/RustScan/archive/refs/tags/2.4.1.tar.gz"
-  sha256 "fa99c18a12d4c0939ab69ddb84ef7b85a1ea01d8fc86df227449d89473531765"
+  url "https://github.com/bee-san/RustScan/archive/refs/tags/4.0.0.tar.gz"
+  sha256 "1346a6712980b1a5a0c8669534dd4a3cdd8ebf0e677f363716b665d02453dbc2"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -11,16 +11,12 @@ class Rustscan < Formula
   end
 
   bottle do
-    manifest_sha256 "1ea148723ac2a99f85c440ee41d5d5f04d9dd7ae66859696ed7197ca1df106ca"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8f80bc29149655a25d29608023319491ec229d3a0d5ff3c7d9e227def273a28a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "920f4b2a297025ca7b330f4366ef530a2ce9b23de84e9a901de47e7cfd59969e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "50ebbe3662730650662c6f4438c06b70c8bf4c635975ecf3bcf9e081a7862af4"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "374f2c989048d26672eb6316f1808fa77a10dfdf11bc9cc84e34a3c790b70b19"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "ad0ca15324e8701793117ae68b6846a0b9551acacece068a1525c4ff997112ea"
-    sha256 cellar: :any_skip_relocation, sonoma:            "86a8d2a183f5bec85dc8c40acb58fc9931bb4fcf9e63d3f7fc271d490e5a7f34"
-    sha256 cellar: :any_skip_relocation, ventura:           "e2e7f59265f5f1acfbdd4dceea11a4b13cd01fec43ede709efe986640674436a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6e51bf6ded5a5d7091c433bc5e6532ed8bc08a1792e7fbc3cf2f9cf7b23ede3e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "045f1455224bee1648c5024d83de72ca209ef19e4784adb2bd5d479bef875bf0"
+    manifest_sha256 "92731176f6cfde469fb8b26c00064933ffeb934f1f5e1addfae264e38093be23"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "37bb961ac00526585e58d73e03ba8fba47bec1efd9a329596aa7ca7e2cddff5e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c6102692241635fb522243bd305d59db8dedbf7865d2b4a00455fdd763d8da67"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e09a0e3fe9270e0be0430eddd74db5f8904529a52579e2737af4194afccf8391"
+    sha256 cellar: :any,                 arm64_linux:       "cbf7b5f8c7c6f4c5617a052a4b4804ff5482630416940d6fce12de336180c19a"
+    sha256 cellar: :any,                 x86_64_linux:      "275e3b6cfad787dd82956d6c82981598eeca18de08032602c4949c23db1df7e8"
   end
 
   depends_on "rust" => :build

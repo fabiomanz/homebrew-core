@@ -1,18 +1,18 @@
 class BitbucketCli < Formula
   desc "CLI for Bitbucket Cloud and Data Center"
   homepage "https://github.com/avivsinai/bitbucket-cli"
-  url "https://github.com/avivsinai/bitbucket-cli/archive/refs/tags/v0.44.0.tar.gz"
-  sha256 "8d5e64560004c4a79b0a927031529b38bb16c639c0c9ed4e56c0247591651d67"
+  url "https://github.com/avivsinai/bitbucket-cli/archive/refs/tags/v0.46.0.tar.gz"
+  sha256 "3e3a0790976b95a913d35519a12add0c5b8d966ec13fbd0368c1cd19f5cd1290"
   license "MIT"
   head "https://github.com/avivsinai/bitbucket-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "db220b35f11d745efbbcf30b649193af5e787e4875d2ec881309199c5997f2c9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7a45cfdcd5465ce9905de3be8eac4ce11ad166e676a00555ababf02f450b69a2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "46df20600f79cbeae5ba7c9bf87d7593338929320c7c244595dac35df93ae567"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d08136d7e8d8b0d860ebedeea042b2de3a809e56fee7d6e102d3af1782f8de33"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cbd3d310dc178b37d98dbf15a5403d28dfdda25c99dc3ede5fc5615344a92f89"
-    sha256 cellar: :any,                 x86_64_linux:      "271e5d950f8b8019012809374a811ac6ccd19c13b6dceea0e50003e7e7943b24"
+    manifest_sha256 "83a933dfaf5649526f161e1a907a3a6c6f5e77d2fccf1a304fb1739e2631106e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad3e62cf9239b91ba6bed58560f79bc49dc47b0b335abd2a4dd7c14f2bb87b19"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1088b4e062b4696c35ca760ef721f0b9b322b0e4b1c24aee1c5fde1bda3a0ecd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "aa3d7f9c5128dc56f9f5959b08f7901b4d53808c12cbcb70440c0b5922a8c6d5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "bec5f5ea35a2be171313717ca25755070e17262dd7e20523ca35e910dd7a5ea6"
+    sha256 cellar: :any,                 x86_64_linux:      "8511b68d9449e0821d31fb0e58d7d39978e4ac57cfcfc6123b2f8c703dd46622"
   end
 
   depends_on "go" => :build

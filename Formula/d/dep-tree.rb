@@ -1,22 +1,18 @@
 class DepTree < Formula
   desc "Tool for visualizing dependencies between files and enforcing dependency rules"
   homepage "https://github.com/gabotechs/dep-tree"
-  url "https://github.com/gabotechs/dep-tree/archive/refs/tags/v0.23.4.tar.gz"
-  sha256 "84f303594bce854527fe85208867a5060314ff3b24990d7c0f2846d364d81d4a"
+  url "https://github.com/gabotechs/dep-tree/archive/refs/tags/v0.25.0.tar.gz"
+  sha256 "a6206af2fa84a9986d735a8a63b462bc16db762e6b53388bf551fd0a06c5421c"
   license "MIT"
   head "https://github.com/gabotechs/dep-tree.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ec3fa12b3912f96720134abfb5f6e31be216c35103385e6ec0eee2ebdea9b4f5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1f2d856abe479d81059b2fbef9eca763b25ef80b5a866e79f074c31633e9f448"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "db5b0ba7c68023a7131be5df7f465f19b3e648954cdbcc32b18a64de497e6b5c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "277fe984bf29633301f181b12e8d447023ed0424dea708b6e32f48b32debce3b"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "277fe984bf29633301f181b12e8d447023ed0424dea708b6e32f48b32debce3b"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "277fe984bf29633301f181b12e8d447023ed0424dea708b6e32f48b32debce3b"
-    sha256 cellar: :any_skip_relocation, sonoma:            "d53ad18af48f54b65b6ef9660a05f770517521c78864484a9c5578c596bd3fa3"
-    sha256 cellar: :any_skip_relocation, ventura:           "d53ad18af48f54b65b6ef9660a05f770517521c78864484a9c5578c596bd3fa3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8d5805e360613eb12e4edf87da4ce8087ea292717af71ff5101dfa67f9710d27"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "79b4c548fcefaef96ec701766efffd0d20fa2a412d52d8d26a2f51a4e39fcf73"
+    manifest_sha256 "94487ee9fee47f71c5a18100f0f2ff80d68d3bee24f9ff32ec5d1b7e48cac1a5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "329036338a00aae46b7be90318a8d20d4fe0baff60b203eff4581da74978551b"
+    sha256 cellar: :any,                 x86_64_linux:      "f7263b8c8491d402141586bd0a1350318cac877d1df3590166e08a1e26f44213"
   end
 
   depends_on "go" => :build
