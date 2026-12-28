@@ -7,5 +7,4 @@ dart-sass	Formula/d/dart-sass.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	2.2.0	
 dart-sdk	Formula/d/dart-sdk.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	3.14.4	3.14.5
 dartaotruntime	Formula/d/dartaotruntime.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	3.14.4	3.14.5
 node	Formula/n/node.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	26.15.1_2	26.15.1_3
-qtimageformats	Formula/q/qtimageformats.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	6.12.1	6.12.1_1
 vulkan-headers	Formula/v/vulkan-headers.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	1.4.363.0	1.4.370.0

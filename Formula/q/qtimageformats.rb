@@ -8,6 +8,7 @@ class Qtimageformats < Formula
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
+  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtimageformats.git", branch: "dev"
 
@@ -17,7 +18,7 @@ class Qtimageformats < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "54fcb5cccf2afd2cdf17f54b9fd3f75c09da789eb46444118c042c5adb5d68f8"
+    sha256 cellar: :any, tahoe: "09d4a3f5966e755b46a7398ea7bfb072df55ec52c2d03eb084576c34461f74d8"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -30,7 +31,10 @@ class Qtimageformats < Formula
 
   on_linux do
     depends_on "jasper"
+    depends_on "libglvnd"
   end
+
+  deny_network_access!
 
   def install
     rm_r("src/3rdparty")
