@@ -1,10 +1,10 @@
 class Lz4 < Formula
   desc "Extremely Fast Compression algorithm"
   homepage "https://lz4.github.io/lz4/"
-  url "https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/lz4-1.11.1.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/legacy/lz4-1.11.1.tar.gz"
-  sha256 "683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7"
+  url "https://github.com/lz4/lz4/archive/refs/tags/v1.12.0.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/lz4-1.12.0.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/legacy/lz4-1.12.0.tar.gz"
+  sha256 "90da509d3f0e5d4c6457ab1046a32c986a8e0785ab899086df1cffbcc2220954"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://github.com/lz4/lz4.git", branch: "dev"
@@ -16,7 +16,7 @@ class Lz4 < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
+    sha256 cellar: :any, tahoe: "3c514cbe82ec0c8d6d63ca2c0ccea5b0a95f2c0e1e6318aad2ddb7c66c56412f"
   end
 
   depends_on "cmake" => :build
