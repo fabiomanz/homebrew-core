@@ -1,18 +1,18 @@
 class DepTree < Formula
   desc "Tool for visualizing dependencies between files and enforcing dependency rules"
   homepage "https://github.com/gabotechs/dep-tree"
-  url "https://github.com/gabotechs/dep-tree/archive/refs/tags/v0.25.0.tar.gz"
-  sha256 "a6206af2fa84a9986d735a8a63b462bc16db762e6b53388bf551fd0a06c5421c"
+  url "https://github.com/gabotechs/dep-tree/archive/refs/tags/v0.28.0.tar.gz"
+  sha256 "30aa40549dd5f036f008e1c260af59ce340d379c9d6d66e9fef980137017ccc4"
   license "MIT"
   head "https://github.com/gabotechs/dep-tree.git", branch: "main"
 
   bottle do
-    manifest_sha256 "94487ee9fee47f71c5a18100f0f2ff80d68d3bee24f9ff32ec5d1b7e48cac1a5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "649c299e8f1e19a1bc56fe4493e42ea5eda8d76e08b812369a23199b32b2ea3c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "329036338a00aae46b7be90318a8d20d4fe0baff60b203eff4581da74978551b"
-    sha256 cellar: :any,                 x86_64_linux:      "f7263b8c8491d402141586bd0a1350318cac877d1df3590166e08a1e26f44213"
+    manifest_sha256 "d780115944cd533d3035abff37741b7d4a24fd554a725ff5b4dbf04c6330a42b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "77ec05ff014d9b2da22f0b24a612bbd3b749ea40c1eeec426fa69d9740f093e8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "77ec05ff014d9b2da22f0b24a612bbd3b749ea40c1eeec426fa69d9740f093e8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "77ec05ff014d9b2da22f0b24a612bbd3b749ea40c1eeec426fa69d9740f093e8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "523c4df7132b13002ba3e6d69be758315e60e6c2b9f88b15f62418a63c8d4a2f"
+    sha256 cellar: :any,                 x86_64_linux:      "fb9d1a8e80115229113cc17152c748dcb2b8697b00389d140cdbcd82e520ea1e"
   end
 
   depends_on "go" => :build

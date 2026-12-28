@@ -32,8 +32,6 @@ class Qtimageformats < Formula
     depends_on "jasper"
   end
 
-  deny_network_access!
-
   def install
     rm_r("src/3rdparty")
 

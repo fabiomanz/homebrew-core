@@ -3,17 +3,17 @@ class Flexget < Formula
 
   desc "Multipurpose automation tool for content"
   homepage "https://www.flexget.com"
-  url "https://files.pythonhosted.org/packages/d2/3f/dcc71814c6fddabe0c06ba759e31d5b685aff9586a6484fc0cac77c776dc/flexget-3.22.25.tar.gz"
-  sha256 "64563da0b9e8c5dc3c8dbde0d9dc2f02ea1270cd2ab256e303e3fd4ba92b19ab"
+  url "https://files.pythonhosted.org/packages/b7/dc/7b9bb30b525f7845c1aff6e7fe64f141a981a9d47a3e2d27903be741b6cb/flexget-3.23.0.tar.gz"
+  sha256 "a710603479e76fc7510ebea539ad4bdd3a39ce7da9a80ec817018108c39b676d"
   license "MIT"
 
   bottle do
-    manifest_sha256 "adf512a9cc67df5a61f1e0ce78868ddbd457553441d0c6efec6d37b9b24de68f"
-    sha256 cellar: :any, arm64_golden_gate: "27b053fc7900bb914861ede068f8d40f739939cb2af5b17e10a999b77df3149a"
-    sha256 cellar: :any, arm64_tahoe:       "73637fdd5075348f695c539bb8986e034e69fc89fc0b33b1481ead3c2e37cecb"
-    sha256 cellar: :any, arm64_sequoia:     "f53399f272be4365a6c84dfb3792a8e77ca7959495ddd371b8ec0a871086bf2b"
-    sha256 cellar: :any, arm64_linux:       "00c628be002bdc10a76ad45bd127bc3fb209884ad8947a80db544d5cae6d6d5e"
-    sha256 cellar: :any, x86_64_linux:      "b6b706b16127ef397c5ec72f9d60d5e49f116f8279ff2facf102a2c1b41e72f8"
+    manifest_sha256 "11a31830d4d82244f98637f199455e675d57eb17806b9224d5a05c90809145d0"
+    sha256 cellar: :any, arm64_golden_gate: "97c560143d26bf6c12c4244eb8812135aaaf36e6420421307ad4c9303b3b3535"
+    sha256 cellar: :any, arm64_tahoe:       "09811ae32ca1afa0cd31083a2c76cfab1588b970e767dd3e900e31573a06e94f"
+    sha256 cellar: :any, arm64_sequoia:     "ea215477472facccbf36dc1edc8e0fda704048bad98df2d0f723740568abeff7"
+    sha256 cellar: :any, arm64_linux:       "ab21cf74ed359b5c8a8b098b1409a3d0b88785df5dcbc8f65cf61d06991783f3"
+    sha256 cellar: :any, x86_64_linux:      "de30ee4efba43a70877408c0653b1a1037e16b5c00d6f97afe94b5c5abc3214b"
   end
 
   depends_on "rust" => :build
@@ -305,8 +305,8 @@ class Flexget < Formula
   end
 
   resource "rebulk" do
-    url "https://files.pythonhosted.org/packages/93/d4/a041d65c18d50b3784b5611c9c8f126a1aed93e9c91db2a762f2d40edea6/rebulk-6.0.6.tar.gz"
-    sha256 "8333be38080cd12154c3bc38ba3776e237b996187fc6def1c929e7ac8c358771"
+    url "https://files.pythonhosted.org/packages/d8/ef/0a2ba5c0d233fcdf6d451cfe3b84b65bdf239d987745c602f4b8df5a5a3a/rebulk-6.1.0.tar.gz"
+    sha256 "4247c6287e5e1a60c90f5914993e46177593d9ebb036ab9998ffbdfad4cb411e"
   end
 
   resource "referencing" do
@@ -365,8 +365,8 @@ class Flexget < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/a8/84/3551659d0d3d54c329b8ac35754c17e4e1270f59910c2c1e5a13f7366d29/typer-0.29.5.tar.gz"
-    sha256 "10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68"
+    url "https://files.pythonhosted.org/packages/18/51/023fa24a8cae06262fa95852a55cf91f243b32cc353af74fe23b2cfb770a/typer-0.30.1.tar.gz"
+    sha256 "bd3dc915be19531d07f0414cef6b93353168238b323a310b48175d1c11aaedb0"
   end
 
   resource "typer-slim" do
@@ -419,15 +419,38 @@ class Flexget < Formula
     sha256 "70392c0fff39459d7f55d0211151401e79e76fcc6e2c22b61add62900359c7c1"
   end
 
+  resource "webui-v1" do
+    url "https://github.com/Flexget/Flexget/releases/download/v3.0.6/webui_v1.zip"
+    sha256 "c9416e2e3f28bb222ec6da5aa67f0ad34bdd0418647de0c3dcdeb1dd5ea29533"
+
+    livecheck do
+      skip "No longer updated"
+    end
+  end
+
+  resource "webui-v2" do
+    url "https://github.com/Flexget/webui/releases/download/2.0.29/dist.zip"
+    sha256 "e6c65b0af8b0ccb54ad401e2e53861058845759cedd99c67bd3e554e665b1964"
+
+    livecheck do
+      url :url
+      strategy :github_latest
+    end
+  end
+
   allow_network_access! :build
 
   def install
-    ENV["BUNDLE_WEBUI"] = "true"
+    ENV["BUNDLE_WEBUI_MODE"] = "local"
     ENV["IMPERSONATE_BUILD_DIR"] = formula_opt_lib("curl-impersonate")
     ENV["IMPERSONATE_LINK_TYPE"] = "dynamic"
     # `pendulum` builds a PyO3 extension through maturin.
     ENV.append_to_rustflags "-C link-arg=-Wl,-undefined,dynamic_lookup" if OS.mac?
-    virtualenv_install_with_resources
+
+    resource("webui-v1").stage buildpath/"flexget/ui/v1/app"
+    resource("webui-v2").stage buildpath/"flexget/ui/v2/dist"
+
+    virtualenv_install_with_resources without: %w[webui-v1 webui-v2]
   end
 
   service do
@@ -451,8 +474,12 @@ class Flexget < Formula
     YAML
     system bin/"flexget", "-c", testpath/"config.yml", "check"
 
+    site_packages = libexec/Language::Python.site_packages(python3)
+    assert_path_exists site_packages/"flexget/ui/v1/app/app.html"
+    assert_path_exists site_packages/"flexget/ui/v2/dist/index.html"
+
     require "utils/linkage"
-    curl_cffi = (libexec/Language::Python.site_packages(python3)).glob("curl_cffi/_wrapper.abi3-*.so").first
+    curl_cffi = site_packages.glob("curl_cffi/_wrapper.abi3-*.so").first
     curl_impersonate = formula_opt_lib("curl-impersonate")/shared_library("libcurl-impersonate")
     assert Utils.binary_linked_to_library?(curl_cffi, curl_impersonate), "Missing linkage to curl-impersonate!"
   end

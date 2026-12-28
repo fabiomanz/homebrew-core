@@ -3,18 +3,18 @@ class Gptme < Formula
 
   desc "AI assistant in your terminal"
   homepage "https://gptme.org/docs/"
-  url "https://files.pythonhosted.org/packages/46/84/ffa5b451dc745e41b99f7193c3810bf069cd8555c3d575a2446652942dc0/gptme-0.40.2.tar.gz"
-  sha256 "1fa084dcc01654d658d2d99ce92db780b70066df168065877d2d07dda5b4d56a"
+  url "https://files.pythonhosted.org/packages/6e/cd/addee252a5fa5b5d29c89b5a08deaef31bc5a0f1017b5dff1712644671bf/gptme-0.41.1.tar.gz"
+  sha256 "0232d7175d8cfa61ee3509203f4cd25ed6c1d7c74de91e0c3b87abb6112a28a4"
   license "MIT"
   head "https://github.com/ErikBjare/gptme.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3a8b81cf3661f2164b9f69cd6ab0e69f60c80b0d2b0722bcd0f5e0fc021edb4a"
-    sha256 cellar: :any, arm64_golden_gate: "d532462b9686c33bcd551acc4604ce8c8060f5be326bbd20f30fce375c7b20b8"
-    sha256 cellar: :any, arm64_tahoe:       "1fba8c744b8fa99436def452e7ad23e5431180b892f71f43ac6a1e9662cb1faa"
-    sha256 cellar: :any, arm64_sequoia:     "e023b212aa6f49b053498051691e3f6f867e90c6cb6554e7b2837a7e57fce37c"
-    sha256 cellar: :any, arm64_linux:       "4f9c7ac6060af4ab058b2511855e8624a18c8484ff939aa3e276127bf5068312"
-    sha256 cellar: :any, x86_64_linux:      "e5cdd44fe5dfd52738960931e2c982ae83eb08252266244e4c65c8338fea98d2"
+    manifest_sha256 "8fb65896314cd33b2f71863a149bd91b801bfa8ef909ddee93cd8236ba811070"
+    sha256 cellar: :any, arm64_golden_gate: "e010523d5ab8957d05ac810a21449932cb023544803f8258b7b33764c279d9c7"
+    sha256 cellar: :any, arm64_tahoe:       "c7036d9aef06a0ab8ca38e56738e4c5502955fa7821d5afeb7de75cdae45827c"
+    sha256 cellar: :any, arm64_sequoia:     "ab4f3aa260b0afe0b185ee61a249dbe436c46a9d7f50195355e2ee60c9e0bd92"
+    sha256 cellar: :any, arm64_linux:       "50e97a5c67b2c331f8bce95535e12e14eea6a8d83532e8d07d5a4d285ebcece9"
+    sha256 cellar: :any, x86_64_linux:      "0ec202830e74f1e5b1f160eee178d8fdbd79556b29525c417962d0a8448fc378"
   end
 
   depends_on "rust" => :build # for jitter
@@ -132,8 +132,8 @@ class Gptme < Formula
   end
 
   resource "json-repair" do
-    url "https://files.pythonhosted.org/packages/a1/9c/1128b9589faeeafe8781d681b41e48cd50bec29f55be83f6ac735aa98db7/json_repair-0.64.10.tar.gz"
-    sha256 "5ecac863042edc067673a6d94f900c8f52840346107068e5f03422c84ce1666d"
+    url "https://files.pythonhosted.org/packages/9e/e7/31d246654733bf86f22d7da12cea3576427cd47cad73d6eb3a586f2f0c13/json_repair-0.64.11.tar.gz"
+    sha256 "5eefab3bf26f02b7c12ecb295442713aec7db47c1c27ad504c84680a97dc3baf"
   end
 
   resource "jsonschema" do
@@ -241,6 +241,11 @@ class Gptme < Formula
     sha256 "4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8"
   end
 
+  resource "pypdf" do
+    url "https://files.pythonhosted.org/packages/34/eb/29d0fc2724ebf0d78be78e6d3f48b2eb3bb44440136b666a0becc2ce99b9/pypdf-7.4.2.tar.gz"
+    sha256 "f1051628b0743fbbb547b7d2a2cfac8a66dafd038605502b8a0f5fd815ce9f59"
+  end
+
   resource "python-dateutil" do
     url "https://files.pythonhosted.org/packages/66/c0/0c8b6ad9f17a802ee498c46e004a0eb49bc148f2fd230864601a86dcf6db/python-dateutil-2.9.0.post0.tar.gz"
     sha256 "37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3"
@@ -272,8 +277,8 @@ class Gptme < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/ea/c3/93184f4accc22cb9d081fc298483da4d2d8be22c546933b423d806fef0e5/regex-2026.12.25.tar.gz"
-    sha256 "2a8f5a70259819ff8c10f2065eb28219e9ae30b2faffd85282203d331636bc4f"
+    url "https://files.pythonhosted.org/packages/45/5d/783e6da8ba6a5b944434423fd853e1eef4ab5bcd645dc8b14db6e2d45ec5/regex-2026.12.28.tar.gz"
+    sha256 "41f106140bdecc9b7bda70c0cfd6ea45e3295ce283e45ca1e4b80788836841cf"
   end
 
   resource "requests" do
@@ -296,9 +301,30 @@ class Gptme < Formula
     sha256 "f4324edc670a0f49750a81b895f35c3adb843cca46f0530f79fc1babb23789dc"
   end
 
+  resource "socksio" do
+    url "https://files.pythonhosted.org/packages/f8/5c/48a7d9495be3d1c651198fd99dbb6ce190e2274d0f28b9051307bdec6b85/socksio-1.0.0.tar.gz"
+    sha256 "f88beb3da5b5c38b9890469de67d0cb0f9d494b78b106ca1845f96c10b91c4ac"
+
+    # Unpin flit-core<3 to support 3.14+
+    patch do
+      url "https://github.com/sethmlarson/socksio/commit/b326406915fd98a8185c1c160165c5b8963b30c1.patch?full_index=1"
+      sha256 "7aefa906b62e2c9a8df255ea742ca97e155ac2e1238e49ce11e3e56e37ee1f8b"
+      type :backport
+      resolves "https://github.com/sethmlarson/socksio/pull/61"
+    end
+
+    # Fix for flit-core>=5
+    patch do
+      url "https://github.com/sethmlarson/socksio/commit/504f7e51682b9526d3ecc7ea893338af1fedfb2d.patch?full_index=1"
+      sha256 "b0c327c4e8fa722669dc372263d735f429015587e02935e2e8cb2b22028c0bfb"
+      type :backport
+      resolves "https://github.com/sethmlarson/socksio/pull/66"
+    end
+  end
+
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/cf/da/71994d1a28a031c9b295196317ce1131c0c2f6e015ecfff7f2613cd33793/sse_starlette-4.0.2.tar.gz"
-    sha256 "525f5965119cfe176966e305a54cd21ffe804df812e8d77263626c4e15859cc5"
+    url "https://files.pythonhosted.org/packages/58/af/24c17900062dc8707632fa44de66573d6dc587d4fb3fe270a0f74be3c9a2/sse_starlette-4.0.3.tar.gz"
+    sha256 "e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4"
   end
 
   resource "stack-data" do
