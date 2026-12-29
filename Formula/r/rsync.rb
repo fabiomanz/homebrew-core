@@ -1,15 +1,15 @@
 class Rsync < Formula
   desc "Utility that provides fast incremental file transfer"
   homepage "https://rsync.samba.org/"
-  url "https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz"
-  mirror "https://rsync.samba.org/ftp/rsync/rsync-3.5.2.tar.gz"
-  sha256 "a10d591825251e070f74c98df3daad195def4ed81b4a2de16169026aea33f6c8"
+  url "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz"
+  mirror "https://rsync.samba.org/ftp/rsync/rsync-3.5.3.tar.gz"
+  sha256 "5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446"
   license "GPL-3.0-or-later"
   compatibility_version 1
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "28091c38549072c5a62566540e6b0209bf081f2f6c5ef3dc338acbcbc54bbc83"
+    sha256 cellar: :any, tahoe: "9d5b020520be68d84014ca557b452af684321b2b797791e0aab008c54bc951a3"
   end
 
   depends_on "libidn2"
@@ -43,8 +43,8 @@ class Rsync < Formula
     mkdir "a"
     mkdir "b"
 
-    ["foo\n", "bar\n", "baz\n"].map.with_index do |s, i|
-      (testpath/"a/#{i + 1}.txt").write s
+    ["foo\n", "bar\n", "baz\n"].each.with_index(1) do |s, index|
+      (testpath/"a/#{index}.txt").write s
     end
 
     system bin/"rsync", "-artv", testpath/"a/", testpath/"b/"

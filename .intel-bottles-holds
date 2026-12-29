@@ -6,10 +6,5 @@ curl-impersonate	Formula/c/curl-impersonate.rb	fb2c61197e96f9ff8c28a99be5c2118c8
 dart-sass	Formula/d/dart-sass.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.2.0	2.3.0
 dart-sdk	Formula/d/dart-sdk.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
 dartaotruntime	Formula/d/dartaotruntime.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
-libksba	Formula/lib/libksba.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.9.2	1.9.3
 maturin	Formula/m/maturin.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.17.1	1.17.3
-netpbm	Formula/n/netpbm.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	10.86.51_1	10.86.52
-node	Formula/n/node.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	26.15.1_2	26.15.1_3
-rsync	Formula/r/rsync.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.5.2	3.5.3
-ruby	Formula/r/ruby.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	4.0.10_1	4.1.0
 vulkan-headers	Formula/v/vulkan-headers.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.4.363.0	1.4.370.0
