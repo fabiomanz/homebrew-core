@@ -1,10 +1,15 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	2.43.5	2.44.8
-curl	Formula/c/curl.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	8.23.0	8.24.0
-curl-impersonate	Formula/c/curl-impersonate.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	2.4.2	2.5.0
-dart-sass	Formula/d/dart-sass.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	2.2.0	2.3.0
-dart-sdk	Formula/d/dart-sdk.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	3.14.4	3.14.5
-dartaotruntime	Formula/d/dartaotruntime.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	3.14.4	3.14.5
-node	Formula/n/node.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	26.15.1_2	26.15.1_3
-vulkan-headers	Formula/v/vulkan-headers.rb	97c3051edfd2e1c7cba7f24bdd04a94c0392935f	1.4.363.0	1.4.370.0
+apr-util	Formula/a/apr-util.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.43.5	2.44.9
+curl	Formula/c/curl.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	8.23.0	8.24.0
+curl-impersonate	Formula/c/curl-impersonate.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.4.2	2.5.0
+dart-sass	Formula/d/dart-sass.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.2.0	2.3.0
+dart-sdk	Formula/d/dart-sdk.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
+dartaotruntime	Formula/d/dartaotruntime.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
+libksba	Formula/lib/libksba.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.9.2	1.9.3
+maturin	Formula/m/maturin.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.17.1	1.17.3
+netpbm	Formula/n/netpbm.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	10.86.51_1	10.86.52
+node	Formula/n/node.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	26.15.1_2	26.15.1_3
+rsync	Formula/r/rsync.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.5.2	3.5.3
+ruby	Formula/r/ruby.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	4.0.10_1	4.1.0
+vulkan-headers	Formula/v/vulkan-headers.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.4.363.0	1.4.370.0

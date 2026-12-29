@@ -1,8 +1,8 @@
 class Lume < Formula
   desc "Create and manage Apple Silicon-native virtual machines"
   homepage "https://cua.ai"
-  url "https://github.com/trycua/cua/archive/refs/tags/lume-v0.11.11.tar.gz"
-  sha256 "f479bc49cc3f62d83f6124ee81889230b529963411f70ae635174b8271e02876"
+  url "https://github.com/trycua/cua/archive/refs/tags/lume-v0.11.19.tar.gz"
+  sha256 "c378e54c73ed33ea96d756118362aba592e1e756f206004328ccb70afc3b4137"
   license "MIT"
   version_scheme 2
   head "https://github.com/trycua/cua.git", branch: "main"
@@ -17,10 +17,10 @@ class Lume < Formula
   end
 
   bottle do
-    manifest_sha256 "c5be0eb133103189ea6f1cf479a9c823d1e22421315e5b8533b93af36a5e1f62"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8680f73f903ce3344abe4d3c0fc226e41305be6766e2fd6fe6eedc7067194a4e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "31e0960701b4a02370494979c126577ba58b70ed038fd8cf81920a537f1710f2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "137262cde2039d522c788aa62e2c21a129c04637eaaac768bd3f040f24f681c1"
+    manifest_sha256 "d6497eef144a644dd10bdda4274c6bab4f08fb7b063042f81db6214ffde79eb8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fbac33a6987222781021e8c412b936e076ca510aee181a41146169c21b812a8c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "caa37d9e752fc11125a07522906632e8d02ca80747779bf047f6364259dae3ca"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9942aeba3267aa385466b275e23a32af435dde7f9dc5eac5a9c8c8734e666f08"
   end
 
   depends_on xcode: ["16.0", :build]
@@ -37,8 +37,7 @@ class Lume < Formula
 
   def install
     cd "libs/lume" do
-      # Swift Build bypasses our compiler and linker shims, so use the native build system.
-      system "swift", "build", "--build-system", "native", "--product", "lume", *std_swift_args
+      system "swift", "build", "--product", "lume", *std_swift_args
       system "/usr/bin/codesign", "-f", "-s", "-",
              "--entitlements", "resources/lume.local.entitlements", # Avoid SIGKILL with ad-hoc signing.
              ".build/release/lume"
