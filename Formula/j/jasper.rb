@@ -1,8 +1,8 @@
 class Jasper < Formula
   desc "Library for manipulating JPEG-2000 images"
   homepage "https://ece.engr.uvic.ca/~frodo/jasper/"
-  url "https://github.com/jasper-software/jasper/releases/download/version-4.3.0/jasper-4.3.0.tar.gz"
-  sha256 "c7f3f2678696fd9479c10ccacc3d8239993a11d9d5e909f9e1b93a20298802f1"
+  url "https://github.com/jasper-software/jasper/releases/download/version-4.3.1/jasper-4.3.1.tar.gz"
+  sha256 "db46f2dd921728a445ecbe278b4e7e4781fd05fded093744474aadb02835f2ec"
   license "JasPer-2.0"
   compatibility_version 2
 
@@ -13,7 +13,7 @@ class Jasper < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "76e9c68247f91a2849d651c923477465d9c04759a058c9534168ef356140508b"
+    sha256 cellar: :any, tahoe: "ea7edda9689bd782f84bc1036b4fb670ed868e08094df49da9ff92c6803af75c"
   end
 
   depends_on "cmake" => :build

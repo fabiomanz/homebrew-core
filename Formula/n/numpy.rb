@@ -1,8 +1,8 @@
 class Numpy < Formula
   desc "Package for scientific computing with Python"
   homepage "https://www.numpy.org/"
-  url "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz"
-  sha256 "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf"
+  url "https://files.pythonhosted.org/packages/fd/66/434d5e79011b6858131da5fe68ec436187e4524c5448d8b070ecfa4b7088/numpy-2.6.0.tar.gz"
+  sha256 "6fcc9ec1756182441386a98badcdda90f3f4146b80732bbb8dd0f46e2e5ac42f"
   # TODO: Remove Zlib from license when release includes
   # https://github.com/numpy/numpy/commit/3d065710eee404a34788deb8f05f977a88879b20
   license all_of: ["BSD-3-Clause", "0BSD", "MIT", "Zlib", "CC0-1.0"]
@@ -11,7 +11,7 @@ class Numpy < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "072c2709de4d6ff80775bc39fa5a043fbbb4be184500f4957e8602eae2526403"
+    sha256 cellar: :any, tahoe: "f558467e679db6c9f700474b3d48ee51b168fb0a18874a736a39fee1bd03e3c3"
   end
 
   depends_on "gcc" => :build # for gfortran
@@ -26,10 +26,11 @@ class Numpy < Formula
   end
 
   def pythons
-    deps.map(&:to_formula)
-        .select { |f| f.name.start_with?("python@") }
-        .sort_by(&:version) # so scripts like `bin/f2py` use newest python
+    deps(/\Apython@3\.\d+\z/).map(&:to_formula)
+                             .sort_by(&:version) # so scripts like `bin/f2py` use newest python
   end
+
+  allow_network_access! :build
 
   def install
     pythons.each do |python|
