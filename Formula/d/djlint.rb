@@ -3,18 +3,18 @@ class Djlint < Formula
 
   desc "Lint & Format HTML Templates"
   homepage "https://djlint.com"
-  url "https://files.pythonhosted.org/packages/bd/f5/30a1fa5b8311f277c0880f121df8a2a9616df8dda60c22d3e708a81a81df/djlint-1.54.21.tar.gz"
-  sha256 "5200bac356f1cbdfc6ac1c1dca4a7ea8942248299a99592faf525b191652692e"
+  url "https://files.pythonhosted.org/packages/81/a4/f403cb36a8f1301ff50a06419f4de09f9888766c45bd09f19f915803ce4a/djlint-1.55.0.tar.gz"
+  sha256 "46b8c8ee6f7fd7d1c9afe747d02089401772f22b3797266642a87a15e10526de"
   license "GPL-3.0-or-later"
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7ad26503d5946513d892e2df8c086fe61d0d3c395c350c96a22abb23fe6a1caf"
-    sha256 cellar: :any, arm64_golden_gate: "46d3edf83752c2eacb6eed326ba56e2fb51831d1a0ee86b86899d8e417a26613"
-    sha256 cellar: :any, arm64_tahoe:       "95c5f6aa29122d9de02e03ffa1efb699b019511864bd67dda80f9d9039ae69e0"
-    sha256 cellar: :any, arm64_sequoia:     "7aebddb6f119998f82eccfd8958a879a7a7c50cd5979de0916a7f6de03d8bf33"
-    sha256 cellar: :any, arm64_linux:       "42e49d6aff8711399c590e1dadbf93b074de131e2f46ed8f6d32616dd6a6b6e8"
-    sha256 cellar: :any, x86_64_linux:      "834a9cc2327bc52762fc484d4b0b03ff23de809d0b01a5deca6665fcaf9ace98"
+    manifest_sha256 "581bc7f26f3ef82a69e248d686732181e80c5f5439ef30000977fca57d16fd88"
+    sha256 cellar: :any, arm64_golden_gate: "375bcf8565330a2963f57b4a26e9481679809e0612016cc71f9c79b94bc8264c"
+    sha256 cellar: :any, arm64_tahoe:       "4d1600c326569d175de81d525c1842c86090325f41e4a31920077bc50f45cbe0"
+    sha256 cellar: :any, arm64_sequoia:     "00721cef4ea54d1bf51a963e8d9ea62b8e08b5d1dd7e3f32a1ab413f761a25a3"
+    sha256 cellar: :any, arm64_linux:       "c977af5c8137107faa5bd596d1b67c107a71a306ebde89cf0aa5aa6a59239418"
+    sha256 cellar: :any, x86_64_linux:      "2ed633b9b14a8ef362b7a952d14e176e306d3943dbb718ca5b5ed1bb9f9a66ea"
   end
 
   depends_on "libyaml"
@@ -41,8 +41,8 @@ class Djlint < Formula
   end
 
   resource "json5" do
-    url "https://files.pythonhosted.org/packages/16/1f/58a4d7ee466f81bc3c7337036380fc6d49de3afb7855d74f8121b1e89b32/json5-0.17.3.tar.gz"
-    sha256 "8d0278ad34ebaa9c3af76d9519274811830224a2d1cd5af156dbd067f461b8a4"
+    url "https://files.pythonhosted.org/packages/54/af/74d109006eee914656c52f2525a999d1b258376faafc469934b8b9ca05ca/json5-0.18.0.tar.gz"
+    sha256 "56bce625b9ca9d43e11ca661161e0ef692103e8eb777dba1afb4779d951bad3c"
   end
 
   resource "pathspec" do

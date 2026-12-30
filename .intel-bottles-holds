@@ -1,10 +1,14 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.43.5	2.44.9
-curl	Formula/c/curl.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	8.23.0	8.24.0
-curl-impersonate	Formula/c/curl-impersonate.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.4.2	2.5.0
-dart-sass	Formula/d/dart-sass.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	2.2.0	2.3.0
-dart-sdk	Formula/d/dart-sdk.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
-dartaotruntime	Formula/d/dartaotruntime.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	3.14.4	3.14.5
-maturin	Formula/m/maturin.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.17.1	1.17.3
-vulkan-headers	Formula/v/vulkan-headers.rb	fb2c61197e96f9ff8c28a99be5c2118c8d13e57c	1.4.363.0	1.4.370.0
+apr-util	Formula/a/apr-util.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.43.5	2.44.10
+curl	Formula/c/curl.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	8.23.0	8.24.0
+curl-impersonate	Formula/c/curl-impersonate.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.4.2	2.5.0
+dart-sass	Formula/d/dart-sass.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.2.0	2.3.0
+dart-sdk	Formula/d/dart-sdk.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	3.14.4	3.14.5
+dartaotruntime	Formula/d/dartaotruntime.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	3.14.4	3.14.5
+ghc	Formula/g/ghc.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	9.14.1	9.14.2
+hadolint	Formula/h/hadolint.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.18.0	2.19.0
+jasper	Formula/j/jasper.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	4.3.0	4.3.1
+maturin	Formula/m/maturin.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.17.1	1.17.3
+numpy	Formula/n/numpy.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.5.5	2.6.0
+vulkan-headers	Formula/v/vulkan-headers.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.4.363.0	1.4.370.0
