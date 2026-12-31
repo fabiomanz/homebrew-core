@@ -1,8 +1,8 @@
 class Tmux < Formula
   desc "Terminal multiplexer"
   homepage "https://tmux.github.io/"
-  url "https://github.com/tmux/tmux/releases/download/3.8a/tmux-3.8a.tar.gz"
-  sha256 "fabf29af2d69e2760f3d07aed912f281907290a25ec4459e31e4b8cff154d0c9"
+  url "https://github.com/tmux/tmux/releases/download/3.8b/tmux-3.8b.tar.gz"
+  sha256 "689bbbcd98b9c70fdca7b40227548ee4d55bf158899a29e9002bdbe011e10e88"
   license "ISC"
   compatibility_version 1
 
@@ -14,7 +14,7 @@ class Tmux < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "993483d738d254e56d00c468a58e8320805fffd7916f3b4b5ce853d1303cbe0b"
+    sha256 cellar: :any, tahoe: "46575e801c98de1f262087968abef5bb67abd04fc1c888f70bb5db048335bdca"
   end
 
   head do
