@@ -1,8 +1,8 @@
 class Gcsfuse < Formula
   desc "User-space file system for interacting with Google Cloud"
   homepage "https://github.com/googlecloudplatform/gcsfuse"
-  url "https://github.com/GoogleCloudPlatform/gcsfuse/archive/refs/tags/v4.2.0.tar.gz"
-  sha256 "d728c9ce4f81d432f825cb1068bddb89c6d883a990b00b26b1f6f29c1ca70eaf"
+  url "https://github.com/GoogleCloudPlatform/gcsfuse/archive/refs/tags/v4.2.2.tar.gz"
+  sha256 "69ccabb6b4a1c71dccb4a08c13534a3a1830c4d5b8fe11585dc7a23558353a96"
   license "Apache-2.0"
   head "https://github.com/GoogleCloudPlatform/gcsfuse.git", branch: "master"
 
@@ -12,9 +12,9 @@ class Gcsfuse < Formula
   end
 
   bottle do
-    manifest_sha256 "ea7ddf44e54521935c3e9154bee9d7d7cae8146c65536521421c9ef64cd41eca"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "9d140d7f3c08458440fd08dd60ef95057f6b6361b70ce57059120a402e45e8ef"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "2df3d23b42809afc682e9294c8b3796dba47235d81a7cc05bf1f737750209085"
+    manifest_sha256 "a693cb73d8eec359195ac1639ca900615a35407ca27636a9ec2e770c40b4e6e2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "7f4f19deb91087d4f9edb43339512e0cc85bf6fa86cd481cddbaf20721c6d6f9"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "0ffb7f7d8540e741bbe0aa759f88ad02ed34215b553b4c0f8d16378d6c4df6f5"
   end
 
   depends_on "go" => :build

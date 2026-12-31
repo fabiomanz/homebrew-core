@@ -1,20 +1,18 @@
 class Dyff < Formula
   desc "Diff tool for YAML files, and sometimes JSON"
   homepage "https://github.com/homeport/dyff"
-  url "https://github.com/homeport/dyff/archive/refs/tags/v1.12.0.tar.gz"
-  sha256 "3edeb78b3166fc7ba4cdea1c9339eacbd57d768f27a77564adf58dc8819df75f"
+  url "https://github.com/homeport/dyff/archive/refs/tags/v1.13.1.tar.gz"
+  sha256 "3ed6ae6dc2ce446d4d639e48d21598bd9ac6caf8570fea264e68433506f5431c"
   license "MIT"
   head "https://github.com/homeport/dyff.git", branch: "main"
 
   bottle do
-    manifest_sha256 "534162454d798927ecfb69c49d3837c7614d36387a90113fd2346f50fbff4e68"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "53f1e8ef3e16aeb9085fe40facebcac2513fbd4f1b19690dce34a854ee0e9d01"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1da8f72c9d8bde308ad42399677949015c4e98b3aa5bff777ec120c1dd902974"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1da8f72c9d8bde308ad42399677949015c4e98b3aa5bff777ec120c1dd902974"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "1da8f72c9d8bde308ad42399677949015c4e98b3aa5bff777ec120c1dd902974"
-    sha256 cellar: :any_skip_relocation, sonoma:            "9fe6041d6fb91a7f4006cb9b43697580db1620c75bb34d4035a6f49daee610bc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1fcf75f06d0b8faa6135bf9a00746193466cd33d7d181e4a25f6dd6fd0decee2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "952916e1820f70aae3a431bdfd2cc072822b9b488e9bc2ce1bcbda11471b9937"
+    manifest_sha256 "4a456caca81c580e02e543504c0000d050f4b2a253fb9c4222838bf24c95c1c0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fff1665e4059719e604bb6255a357c14cc1f7eac315df93a647fa968c217881b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fff1665e4059719e604bb6255a357c14cc1f7eac315df93a647fa968c217881b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fff1665e4059719e604bb6255a357c14cc1f7eac315df93a647fa968c217881b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ead3dc7d05a054fb96ed4f3378b70bd8c2a59e2e9a689fe08c8e755d60447202"
+    sha256 cellar: :any,                 x86_64_linux:      "325838f0415fb9bbabc57e34e9623f6537357b24c052ff6c325fdcae19f75bd0"
   end
 
   depends_on "go" => :build

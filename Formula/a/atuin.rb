@@ -1,18 +1,18 @@
 class Atuin < Formula
   desc "Improved shell history for zsh, bash, fish and nushell"
   homepage "https://atuin.sh/"
-  url "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz"
-  sha256 "c0d24bf2d9a6885be33b57a3c7ec878d82d697eabfb2eea9d2c2385cbcf8e938"
+  url "https://github.com/atuinsh/atuin/releases/download/v18.30.1/source.tar.gz"
+  sha256 "3d619744434ff009709b778b330b09fe3ac0535131871a517f1b301f79432120"
   license "MIT"
   head "https://github.com/atuinsh/atuin.git", branch: "main"
 
   bottle do
-    manifest_sha256 "15cca733b8c140adfad5d8c60e89e5f547e51f4eeb5df748bf4b63ae5292ee0a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e793791d1c49892ca160838a2d3a74f4eb9f40e05e9a0d214bbcce48da9f2cda"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "748a3728317f21e2bc62049f7269a9e6473ad2bfae184487bb390f6fe50bdf81"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b45ee39009ae58fa0c54ecafe1ad58f9fd5e6ebfa9766d77062f5563af33c39b"
-    sha256 cellar: :any,                 arm64_linux:       "7dd60cbcac3b82a66b16fc12e047f7de3a6350bdf89bcbbba74400b5f4ccabb4"
-    sha256 cellar: :any,                 x86_64_linux:      "1d7601874c2abd64ae78c4d3d6e3adca1b87b4359e71e2a5a4414003bc2e646b"
+    manifest_sha256 "daf47c53f842e221909096d5cc284373b2bf3c12a141ac5c21f16d2f96b970da"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0bec8aa4dcfae9b98cb1ed0c5381334e0344d3ba0c8261a9a7f6e30e5ba5afff"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1bfe3d6e95dd33a92eae327872f0b5c20d89b44bb0a3021de497958b67afc19e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "82919730e1d0e208c6f430288c3c579151eb9d6f58659ca164d85769794c9109"
+    sha256 cellar: :any,                 arm64_linux:       "7a6d8e4ec99e4b077828ac3fe7a26365ca6f0ae6fa7b69d27f23cc773f75337a"
+    sha256 cellar: :any,                 x86_64_linux:      "54614fa0e1ca26530a5b7552eefbed71eca61f1036c310ec73fbcf9c61d29325"
   end
 
   depends_on "pkgconf" => :build

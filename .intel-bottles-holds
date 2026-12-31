@@ -1,10 +1,16 @@
 # name, path, upstream commit, held version, upstream version -- see release_holds.sh
-apr-util	Formula/a/apr-util.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.6.5_1	1.6.6
-awscli	Formula/a/awscli.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.43.5	2.44.10
-curl	Formula/c/curl.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	8.23.0	8.24.0
-curl-impersonate	Formula/c/curl-impersonate.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.4.2	2.5.0
-dart-sass	Formula/d/dart-sass.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	2.2.0	2.3.0
-dart-sdk	Formula/d/dart-sdk.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	3.14.4	3.14.5
-dartaotruntime	Formula/d/dartaotruntime.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	3.14.4	3.14.5
-maturin	Formula/m/maturin.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.17.1	1.17.3
-vulkan-headers	Formula/v/vulkan-headers.rb	f998346260b12f387a2e0b87769b53a49a09d8cd	1.4.363.0	1.4.370.0
+apr-util	Formula/a/apr-util.rb	b000cb7ac11335447aee725c40c30865031c523e	1.6.5_1	1.6.6
+awscli	Formula/a/awscli.rb	b000cb7ac11335447aee725c40c30865031c523e	2.43.5	2.44.11
+cargo-c	Formula/c/cargo-c.rb	b000cb7ac11335447aee725c40c30865031c523e	0.10.28	0.10.28_1
+curl	Formula/c/curl.rb	b000cb7ac11335447aee725c40c30865031c523e	8.23.0	8.24.0
+curl-impersonate	Formula/c/curl-impersonate.rb	b000cb7ac11335447aee725c40c30865031c523e	2.4.2	2.5.0
+dart-sass	Formula/d/dart-sass.rb	b000cb7ac11335447aee725c40c30865031c523e	2.2.0	2.3.0
+dart-sdk	Formula/d/dart-sdk.rb	b000cb7ac11335447aee725c40c30865031c523e	3.14.4	3.14.5
+dartaotruntime	Formula/d/dartaotruntime.rb	b000cb7ac11335447aee725c40c30865031c523e	3.14.4	3.14.5
+hadolint	Formula/h/hadolint.rb	b000cb7ac11335447aee725c40c30865031c523e	2.19.0	2.20.0
+libgit2	Formula/lib/libgit2.rb	b000cb7ac11335447aee725c40c30865031c523e	1.9.8	2.0.0
+librist	Formula/lib/librist.rb	b000cb7ac11335447aee725c40c30865031c523e	0.2.21	0.2.22
+maturin	Formula/m/maturin.rb	b000cb7ac11335447aee725c40c30865031c523e	1.17.1	1.17.3
+rust	Formula/r/rust.rb	b000cb7ac11335447aee725c40c30865031c523e	1.101.0	1.101.0_1
+tmux	Formula/t/tmux.rb	b000cb7ac11335447aee725c40c30865031c523e	3.8a	3.8b
+vulkan-headers	Formula/v/vulkan-headers.rb	b000cb7ac11335447aee725c40c30865031c523e	1.4.363.0	1.4.370.0

@@ -1,18 +1,18 @@
 class Abricate < Formula
   desc "Find antimicrobial resistance and virulence genes in contigs"
   homepage "https://github.com/tseemann/abricate"
-  url "https://github.com/tseemann/abricate/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "289047ffd8384b84ee553f85438690fde4e38efcae440730da9e13173896566b"
+  url "https://github.com/tseemann/abricate/archive/refs/tags/v2.13.0.tar.gz"
+  sha256 "e0bfa0c839f919221c9778fc25906f2826da1f6b3893795a0dbfc542074e758d"
   license "GPL-2.0-only"
   head "https://github.com/tseemann/abricate.git", branch: "master"
 
   bottle do
-    manifest_sha256 "961a080063b9641547c0c59edde7babb3755a9109aaf5bf959393e68a2e03cef"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9b4beda43b31e4c6274cba3a7881793017b2fe166352832245a30891fed96d3f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9b4beda43b31e4c6274cba3a7881793017b2fe166352832245a30891fed96d3f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9b4beda43b31e4c6274cba3a7881793017b2fe166352832245a30891fed96d3f"
-    sha256 cellar: :any,                 arm64_linux:       "62c753dffcbe08c05d54562657ae1c907663c4702c16ded630ff08e4a673db60"
-    sha256 cellar: :any,                 x86_64_linux:      "3ff1d746824f560b51b0d361e0545f2c0881cd77c90e89159265ff2bf0ab0dc4"
+    manifest_sha256 "fbdb1ea20413215a3c4d6dd0e2df4b8925b9db08dc2940fdb216d824572e2b7d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84a892d9a6aa83b15f9d0406eb59374089882a8022bf2493cdae4bf33afe5c9f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "84a892d9a6aa83b15f9d0406eb59374089882a8022bf2493cdae4bf33afe5c9f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "84a892d9a6aa83b15f9d0406eb59374089882a8022bf2493cdae4bf33afe5c9f"
+    sha256 cellar: :any,                 arm64_linux:       "5323edb96e13f95af4f8c268894f5df9f6897ffe8455fbcd94c09c11a295d40c"
+    sha256 cellar: :any,                 x86_64_linux:      "2c82c60cd8e266d5291ac20248614ed98372a0fd755eee4dcf3bf99952e5e214"
   end
 
   deprecate! date: "2027-03-31", because: "needs deprecated `blast` which needs EOL `mbedtls@3`"
