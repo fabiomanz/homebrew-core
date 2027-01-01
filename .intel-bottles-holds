@@ -7,9 +7,6 @@ curl-impersonate	Formula/c/curl-impersonate.rb	59d96ff289b25f81180de7995221ff862
 dart-sass	Formula/d/dart-sass.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	2.2.0	2.3.0
 dart-sdk	Formula/d/dart-sdk.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	3.14.4	3.14.5
 dartaotruntime	Formula/d/dartaotruntime.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	3.14.4	3.14.5
-faac	Formula/f/faac.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	3.1.2	3.2
 ggml	Formula/g/ggml.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	1.3.0	1.4.0
 maturin	Formula/m/maturin.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	1.17.1	1.17.3
-povray	Formula/p/povray.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	3.7.0.10_17	3.7.0.10_18
 vulkan-headers	Formula/v/vulkan-headers.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	1.4.363.0	1.4.370.0
-xorgproto	Formula/x/xorgproto.rb	59d96ff289b25f81180de7995221ff862aa0a3b2	2026.1	2026.2

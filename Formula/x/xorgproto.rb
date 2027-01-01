@@ -1,8 +1,8 @@
 class Xorgproto < Formula
   desc "X.Org: Protocol Headers"
   homepage "https://www.x.org/"
-  url "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2026.1.tar.gz"
-  sha256 "7fa90e48cbaca6bc4c99d176e88c5c147ab0ed42358e14a0869ee9c8a610ae7e"
+  url "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2026.2.tar.gz"
+  sha256 "0e015dd622e1e06fc6dade914623a4ab3438e2010d7462ac9b920b0b07de1ac1"
   license "MIT"
   compatibility_version 1
 
@@ -13,11 +13,13 @@ class Xorgproto < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, tahoe: "5286465a0d9c7954041bcec0ebee5641b6c8018b3f679eaa8595b029a44c2af9"
+    sha256 cellar: :any_skip_relocation, tahoe: "443443ebc496819540fa257156d13abb9283807a655b3782d6780f83a7254866"
   end
 
   depends_on "pkgconf" => [:build, :test]
   depends_on "util-macros" => :build
+
+  deny_network_access!
 
   def install
     args = %W[

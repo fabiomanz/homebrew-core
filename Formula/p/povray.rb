@@ -2,7 +2,7 @@ class Povray < Formula
   desc "Persistence Of Vision RAYtracer (POVRAY)"
   homepage "https://www.povray.org/"
   license "AGPL-3.0-or-later"
-  revision 17
+  revision 18
 
   stable do
     url "https://github.com/POV-Ray/povray/archive/refs/tags/v3.7.0.10.tar.gz"
@@ -32,11 +32,12 @@ class Povray < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "06116edcd16a5ded165012841c6d14d39c2374a0274da341948942f56540200d"
+    sha256 tahoe: "757e22a222f6a36b201a7acd4ebe088f5f5baf56eb609ca86cb7983dce283fa5"
   end
 
   head do
     url "https://github.com/POV-Ray/povray.git", branch: "master"
+
     depends_on "boost" => :build
   end
 
@@ -53,6 +54,8 @@ class Povray < Formula
     depends_on "zlib-ng-compat"
   end
 
+  deny_network_access!
+
   def install
     ENV.cxx11
     # See https://github.com/freebsd/freebsd-ports/commit/6133473e4227abbfcf023bea6ab5eeed9c17e55b
@@ -61,7 +64,8 @@ class Povray < Formula
     end
 
     # Workaround for Xcode 16.3+, issue ref: https://github.com/POV-Ray/povray/issues/479
-    inreplace "source/#{build.stable? ? "backend" : "core"}/shape/truetype.cpp",
+    source_dir = build.stable? ? "backend" : "core"
+    inreplace "source/#{source_dir}/shape/truetype.cpp",
               "#if !defined(TARGET_OS_MAC)",
               "#if !defined(__MACTYPES__)"
 
@@ -71,8 +75,9 @@ class Povray < Formula
     # Disable optimizations similar to Debian/Fedora. This mainly removes `-ffast-math`
     # as `povray` has open bugs like https://github.com/POV-Ray/povray/issues/460.
     # Other optimizations like `-O3` and `-march=native` were always removed by brew.
+    build_user = tap&.user || "Homebrew"
     args = %W[
-      COMPILED_BY=#{tap&.user || "Homebrew"}
+      COMPILED_BY=#{build_user}
       --disable-optimiz
       --mandir=#{man}
       --with-boost=#{formula_opt_prefix("boost")}
