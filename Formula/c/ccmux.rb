@@ -1,17 +1,17 @@
 class Ccmux < Formula
   desc "Run all your AI coding agents in tmux"
   homepage "https://github.com/epilande/ccmux"
-  url "https://github.com/epilande/ccmux/archive/refs/tags/v1.4.8.tar.gz"
-  sha256 "70735ea6561415e1c10fc3fa190d7f9860904d8d690a04447e02d7ff0c00c687"
+  url "https://github.com/epilande/ccmux/archive/refs/tags/v1.5.1.tar.gz"
+  sha256 "688318a2e0ddd080969824abad46036f286096d5287895da48a36aaf9a1154e9"
   license "MIT"
 
   bottle do
-    manifest_sha256 "01eec0d90820add61702c8623c3bf53c84e218c00a8603603b63ec848204a7ac"
-    sha256 arm64_golden_gate: "c7d22d839018ba275c2fbd79101e13a1a2c965feb7a33383aca0eda8633a0c78"
-    sha256 arm64_tahoe:       "dc4c4333dca7046e0fcfa34c311e9f5efa46a56c436217bd6e09823c0734819b"
-    sha256 arm64_sequoia:     "7d59b299538563d1eeedd876769b909de29a24ccc0954e4e47f50e89a375330b"
-    sha256 arm64_linux:       "814c592642f629492b0468f494bd76fa7bbb8c84f7a0bc1a9008e1bb9a4ec2fc"
-    sha256 x86_64_linux:      "9edcc5ca45984f5ff820ccd8d443a06a6b6173a6155ce776a00e6711ba3b2e03"
+    manifest_sha256 "92020f6f3f22a38ee5f04a7c65a9dc45f3d7e0e9bdd2a7eec3c0bb84f2dab3cb"
+    sha256 arm64_golden_gate: "58cce9438dc24d93467dd7c4b49fd48d96a83cfa976e95cc17507bbfea6719aa"
+    sha256 arm64_tahoe:       "dc0c920ec1f2e596bd2296239491de3f439e8d325c0bffe03030731e4ec06712"
+    sha256 arm64_sequoia:     "962961c9cec52c090c8d70f742d3d2901402ca81fcaa853861a166f34dc292f4"
+    sha256 arm64_linux:       "6886bc413a28a6e2accc857ee5928c078d26768e6de6b2f6809e53a47a4b89c6"
+    sha256 x86_64_linux:      "3c6c73f76857dd184eb6c02334ad416f0b1e3ec54aa804e122f93a9eb8ddd88e"
   end
 
   depends_on "bun" => :build

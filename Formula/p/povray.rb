@@ -37,7 +37,6 @@ class Povray < Formula
 
   head do
     url "https://github.com/POV-Ray/povray.git", branch: "master"
-
     depends_on "boost" => :build
   end
 
@@ -54,8 +53,6 @@ class Povray < Formula
     depends_on "zlib-ng-compat"
   end
 
-  deny_network_access!
-
   def install
     ENV.cxx11
     # See https://github.com/freebsd/freebsd-ports/commit/6133473e4227abbfcf023bea6ab5eeed9c17e55b
@@ -64,8 +61,7 @@ class Povray < Formula
     end
 
     # Workaround for Xcode 16.3+, issue ref: https://github.com/POV-Ray/povray/issues/479
-    source_dir = build.stable? ? "backend" : "core"
-    inreplace "source/#{source_dir}/shape/truetype.cpp",
+    inreplace "source/#{build.stable? ? "backend" : "core"}/shape/truetype.cpp",
               "#if !defined(TARGET_OS_MAC)",
               "#if !defined(__MACTYPES__)"
 
@@ -75,9 +71,8 @@ class Povray < Formula
     # Disable optimizations similar to Debian/Fedora. This mainly removes `-ffast-math`
     # as `povray` has open bugs like https://github.com/POV-Ray/povray/issues/460.
     # Other optimizations like `-O3` and `-march=native` were always removed by brew.
-    build_user = tap&.user || "Homebrew"
     args = %W[
-      COMPILED_BY=#{build_user}
+      COMPILED_BY=#{tap&.user || "Homebrew"}
       --disable-optimiz
       --mandir=#{man}
       --with-boost=#{formula_opt_prefix("boost")}

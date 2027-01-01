@@ -31,8 +31,6 @@ class Boost < Formula
     depends_on "zlib-ng-compat"
   end
 
-  deny_network_access!
-
   def install
     # Force boost to compile with the desired compiler
     open("user-config.jam", "a") do |file|
@@ -44,11 +42,11 @@ class Boost < Formula
     end
 
     # libdir should be set by --prefix but isn't
-    icu4c_prefix = dep("icu4c").opt_prefix
+    icu4c = deps.map(&:to_formula).find { |f| f.name.match?(/^icu4c@\d+$/) }
     bootstrap_args = %W[
       --prefix=#{prefix}
       --libdir=#{lib}
-      --with-icu=#{icu4c_prefix}
+      --with-icu=#{icu4c.opt_prefix}
     ]
 
     # Handle libraries that will not be built.
