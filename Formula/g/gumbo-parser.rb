@@ -1,19 +1,21 @@
 class GumboParser < Formula
   desc "C99 library for parsing HTML5"
   homepage "https://codeberg.org/gumbo-parser/gumbo-parser"
-  url "https://codeberg.org/gumbo-parser/gumbo-parser/archive/0.14.1.tar.gz"
-  sha256 "ba5d13b9b508ec693613b3b61518163aced38f8e885f7e28dc047348a4e61365"
+  url "https://codeberg.org/gumbo-parser/gumbo-parser/archive/0.14.2.tar.gz"
+  sha256 "69a9b706da7f0f66b646d4a6e115d33bf99ae208c18ce12029eded6d44e19e65"
   license "Apache-2.0"
   compatibility_version 2
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "ebd05a6d17b0c0dd6c6c2267c2992d02e9733e255817840c58a24aa345f511b0"
+    sha256 cellar: :any, tahoe: "a7222a945936335db80b98ab749032be739cee1773d289124b2a44c0b6b82ee4"
   end
 
   depends_on "autoconf" => :build
   depends_on "automake" => :build
   depends_on "libtool" => :build
+
+  deny_network_access!
 
   def install
     system "./autogen.sh"

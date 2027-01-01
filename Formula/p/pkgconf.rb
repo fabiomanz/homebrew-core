@@ -1,10 +1,10 @@
 class Pkgconf < Formula
   desc "Package compiler and linker metadata toolkit"
   homepage "https://github.com/pkgconf/pkgconf"
-  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz"
-  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz"
-  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.11.tar.xz"
-  sha256 "d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4"
+  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.12.tar.xz"
+  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz"
+  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.12.tar.xz"
+  sha256 "0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df"
   license "ISC"
   compatibility_version 3
 
@@ -15,7 +15,7 @@ class Pkgconf < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 tahoe: "3bd1b9a60eb9d86f00930c6b2c3eb71cbd9b35c3e7f8e7599863489a9ad38f13"
+    sha256 tahoe: "f10ad4795471a44c2b6c6343997000761743a0f478ae8d97efe8af3ece2807d5"
   end
 
   head do
@@ -53,6 +53,7 @@ class Pkgconf < Formula
       ["#{HOMEBREW_LIBRARY}/Homebrew/os/linux/pkgconfig"]
     end
 
+    sdk_root = MacOS.sdk_path if OS.mac?
     if build.head?
       # Autotools build is planned for removal in pkgconf 3.1
       resource("muon").stage do
@@ -66,7 +67,7 @@ class Pkgconf < Formula
 
       args = %W[
         -Dwith-pkg-config-dir=#{pc_path.uniq.join(File::PATH_SEPARATOR)}
-        -Dwith-system-includedir=#{MacOS.sdk_path if OS.mac?}/usr/include
+        -Dwith-system-includedir=#{sdk_root}/usr/include
         -Dwith-system-libdir=/usr/lib
       ]
 
@@ -77,7 +78,7 @@ class Pkgconf < Formula
       args = %W[
         --disable-silent-rules
         --with-pkg-config-dir=#{pc_path.uniq.join(File::PATH_SEPARATOR)}
-        --with-system-includedir=#{MacOS.sdk_path if OS.mac?}/usr/include
+        --with-system-includedir=#{sdk_root}/usr/include
         --with-system-libdir=/usr/lib
       ]
 

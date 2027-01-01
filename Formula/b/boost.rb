@@ -1,11 +1,10 @@
 class Boost < Formula
   desc "Collection of portable C++ source libraries"
   homepage "https://www.boost.org/"
-  url "https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz"
-  sha256 "ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411"
+  url "https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz"
+  sha256 "1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f"
   license "BSL-1.0"
-  revision 1
-  compatibility_version 2
+  compatibility_version 3
   head "https://github.com/boostorg/boost.git", branch: "master"
 
   livecheck do
@@ -18,7 +17,7 @@ class Boost < Formula
 
   bottle do
     root_url "https://github.com/fabiomanz/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, tahoe: "a93b4255c107c667c8dd6f46f852a9cbb6e7d42aeb66745bb490e926a01d1643"
+    sha256 cellar: :any, tahoe: "df66a9a365ec9be99d75351debc4df06b83af1b16c530c513798f9db3b7fcb87"
   end
 
   depends_on "icu4c@79"
@@ -31,6 +30,8 @@ class Boost < Formula
     depends_on "zlib-ng-compat"
   end
 
+  deny_network_access!
+
   def install
     # Force boost to compile with the desired compiler
     open("user-config.jam", "a") do |file|
@@ -42,11 +43,11 @@ class Boost < Formula
     end
 
     # libdir should be set by --prefix but isn't
-    icu4c = deps.map(&:to_formula).find { |f| f.name.match?(/^icu4c@\d+$/) }
+    icu4c_prefix = dep("icu4c").opt_prefix
     bootstrap_args = %W[
       --prefix=#{prefix}
       --libdir=#{lib}
-      --with-icu=#{icu4c.opt_prefix}
+      --with-icu=#{icu4c_prefix}
     ]
 
     # Handle libraries that will not be built.
